@@ -1,0 +1,8019 @@
+{
+  "info": {
+    "description": "Industrial robotic arms annotated using Grounding DINO",
+    "version": "1.0",
+    "year": 2026
+  },
+  "licenses": [
+    {
+      "id": 1,
+      "name": "See individual Wikimedia Commons source pages for license information"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "robot_arm_0001.jpg",
+      "width": 1280,
+      "height": 850,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chemical_Genomics_Robot.jpg"
+    },
+    {
+      "id": 2,
+      "file_name": "robot_arm_0002.jpg",
+      "width": 1280,
+      "height": 706,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_ST_1X7A0331.jpg"
+    },
+    {
+      "id": 3,
+      "file_name": "robot_arm_0003.jpg",
+      "width": 1280,
+      "height": 706,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_ST_1X7A0332.jpg"
+    },
+    {
+      "id": 4,
+      "file_name": "robot_arm_0004.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoops_Basketball_Robotic_Arm.JPG"
+    },
+    {
+      "id": 5,
+      "file_name": "robot_arm_0005.jpg",
+      "width": 1280,
+      "height": 625,
+      "source_url": "https://commons.wikimedia.org/wiki/File:IDF-Puma-by-Zachi-Evenor.jpg"
+    },
+    {
+      "id": 6,
+      "file_name": "robot_arm_0006.jpg",
+      "width": 1280,
+      "height": 852,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_automation_setup_shows_robotic_arm_and_equipment_for_laboratory_tasks.jpg"
+    },
+    {
+      "id": 7,
+      "file_name": "robot_arm_0007.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_designing_a_Rail_guided_robotic_arm_prototype.jpg"
+    },
+    {
+      "id": 8,
+      "file_name": "robot_arm_0008.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_machining_custom_parts_for_Robotic_Arm.jpg"
+    },
+    {
+      "id": 9,
+      "file_name": "robot_arm_0009.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_01.jpg"
+    },
+    {
+      "id": 10,
+      "file_name": "robot_arm_0010.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_02.jpg"
+    },
+    {
+      "id": 11,
+      "file_name": "robot_arm_0011.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_03.jpg"
+    },
+    {
+      "id": 12,
+      "file_name": "robot_arm_0012.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_01.jpg"
+    },
+    {
+      "id": 13,
+      "file_name": "robot_arm_0013.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg"
+    },
+    {
+      "id": 14,
+      "file_name": "robot_arm_0014.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_03.jpg"
+    },
+    {
+      "id": 15,
+      "file_name": "robot_arm_0015.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_04.jpg"
+    },
+    {
+      "id": 16,
+      "file_name": "robot_arm_0016.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_05.jpg"
+    },
+    {
+      "id": 17,
+      "file_name": "robot_arm_0017.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_06.jpg"
+    },
+    {
+      "id": 18,
+      "file_name": "robot_arm_0018.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_07.jpg"
+    },
+    {
+      "id": 19,
+      "file_name": "robot_arm_0019.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_08.jpg"
+    },
+    {
+      "id": 20,
+      "file_name": "robot_arm_0020.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_09.jpg"
+    },
+    {
+      "id": 21,
+      "file_name": "robot_arm_0021.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_10.jpg"
+    },
+    {
+      "id": 22,
+      "file_name": "robot_arm_0022.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_11.jpg"
+    },
+    {
+      "id": 23,
+      "file_name": "robot_arm_0023.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_12.jpg"
+    },
+    {
+      "id": 24,
+      "file_name": "robot_arm_0024.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_13.jpg"
+    },
+    {
+      "id": 25,
+      "file_name": "robot_arm_0025.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_14.jpg"
+    },
+    {
+      "id": 26,
+      "file_name": "robot_arm_0026.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_15.jpg"
+    },
+    {
+      "id": 27,
+      "file_name": "robot_arm_0027.jpg",
+      "width": 1280,
+      "height": 874,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_hand_crafted_three_finger_robotic_arm-1.jpg"
+    },
+    {
+      "id": 28,
+      "file_name": "robot_arm_0028.jpg",
+      "width": 1280,
+      "height": 901,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_hand_crafted_three_finger_robotic_arm-2.jpg"
+    },
+    {
+      "id": 29,
+      "file_name": "robot_arm_0029.jpg",
+      "width": 1280,
+      "height": 848,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor)_-_20191228.jpg"
+    },
+    {
+      "id": 30,
+      "file_name": "robot_arm_0030.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga.jpg"
+    },
+    {
+      "id": 31,
+      "file_name": "robot_arm_0031.jpg",
+      "width": 1280,
+      "height": 1280,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_6.jpg"
+    },
+    {
+      "id": 32,
+      "file_name": "robot_arm_0032.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_hunting_Leona_Amarga.jpg"
+    },
+    {
+      "id": 33,
+      "file_name": "robot_arm_0033.jpg",
+      "width": 1280,
+      "height": 1627,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Robotic_Arm_-_GPN-2000-001817.jpg"
+    },
+    {
+      "id": 34,
+      "file_name": "robot_arm_0034.jpg",
+      "width": 1280,
+      "height": 720,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg"
+    },
+    {
+      "id": 35,
+      "file_name": "robot_arm_0035.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robotic_Arm_Polishing_Guitars_at_Martin_Guitar_Factory.jpg"
+    },
+    {
+      "id": 36,
+      "file_name": "robot_arm_0036.jpg",
+      "width": 1280,
+      "height": 782,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SCARA_manipulator_representation.svg"
+    },
+    {
+      "id": 37,
+      "file_name": "robot_arm_0037.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:TOSY_Arm_Robot.JPG"
+    },
+    {
+      "id": 38,
+      "file_name": "robot_arm_0038.jpg",
+      "width": 1280,
+      "height": 1036,
+      "source_url": "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png"
+    },
+    {
+      "id": 39,
+      "file_name": "robot_arm_0039.jpg",
+      "width": 1280,
+      "height": 1484,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Unimate_500_PUMA_Deutsches_Museum.jpg"
+    },
+    {
+      "id": 40,
+      "file_name": "robot_arm_0040.jpg",
+      "width": 1280,
+      "height": 715,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Ford_Puma_Rally_1_Fourmaux.jpg"
+    },
+    {
+      "id": 41,
+      "file_name": "robot_arm_0041.jpg",
+      "width": 1280,
+      "height": 684,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Ford_Puma_Rally_1_Munster.jpg"
+    },
+    {
+      "id": 42,
+      "file_name": "robot_arm_0042.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_and_Autumn_Siegel_with_robotic_tic_tac_toe.jpg"
+    },
+    {
+      "id": 43,
+      "file_name": "robot_arm_0043.jpg",
+      "width": 1280,
+      "height": 720,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_Siegel_testing_responses_of_robotic_spider.png"
+    },
+    {
+      "id": 44,
+      "file_name": "robot_arm_0044.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_Siegel_with_small_5_finger_robot_arm.jpg"
+    },
+    {
+      "id": 45,
+      "file_name": "robot_arm_0045.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_and_John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA.jpg"
+    },
+    {
+      "id": 46,
+      "file_name": "robot_arm_0046.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bio-inspired_7ft_robotic_spider.jpg"
+    },
+    {
+      "id": 47,
+      "file_name": "robot_arm_0047.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bra%C3%A7o_rob%C3%B3tico_colaborativo_Universal_Robots_UR3_no_Laborat%C3%B3rio_de_Investiga%C3%A7%C3%A3o_e_Inova%C3%A7%C3%A3o,_CeDRI,_Bragan%C3%A7a.jpg"
+    },
+    {
+      "id": 48,
+      "file_name": "robot_arm_0048.jpg",
+      "width": 1280,
+      "height": 998,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Computer_Integrated_Manufacturing_Systems(CMS)Unimate_Pumo_500_%26_Pumo_560_Robots_1986(2).jpg"
+    },
+    {
+      "id": 49,
+      "file_name": "robot_arm_0049.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Computer_Integrated_Manufacturing_Systems(CMS)Unimate_Pumo_500_%26_Pumo_560_robots_1986(1).jpg"
+    },
+    {
+      "id": 50,
+      "file_name": "robot_arm_0050.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Daniel_Sou%C4%8Dek_U21_Czech_Republic_vs_Greece_10-10-2019.jpg"
+    },
+    {
+      "id": 51,
+      "file_name": "robot_arm_0051.jpg",
+      "width": 1280,
+      "height": 837,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Family_designed_7ft_robotic_spider.jpg"
+    },
+    {
+      "id": 52,
+      "file_name": "robot_arm_0052.jpg",
+      "width": 1280,
+      "height": 713,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_(2019)_IMG_9475.jpg"
+    },
+    {
+      "id": 53,
+      "file_name": "robot_arm_0053.jpg",
+      "width": 1280,
+      "height": 788,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_(2024)_IMG_9869.jpg"
+    },
+    {
+      "id": 54,
+      "file_name": "robot_arm_0054.jpg",
+      "width": 1280,
+      "height": 811,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_(2024)_IMG_9871.jpg"
+    },
+    {
+      "id": 55,
+      "file_name": "robot_arm_0055.jpg",
+      "width": 1280,
+      "height": 852,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_(2024)_IMG_9878.jpg"
+    },
+    {
+      "id": 56,
+      "file_name": "robot_arm_0056.jpg",
+      "width": 1280,
+      "height": 756,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Autofr%C3%BChling_Ulm_2025_DSC_8720.jpg"
+    },
+    {
+      "id": 57,
+      "file_name": "robot_arm_0057.jpg",
+      "width": 1280,
+      "height": 780,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Autofr%C3%BChling_Ulm_2025_DSC_8726.jpg"
+    },
+    {
+      "id": 58,
+      "file_name": "robot_arm_0058.jpg",
+      "width": 1280,
+      "height": 855,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_DSC_8995.jpg"
+    },
+    {
+      "id": 59,
+      "file_name": "robot_arm_0059.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_7ft_wide_robotic_spider_by_MRISAR.jpg"
+    },
+    {
+      "id": 60,
+      "file_name": "robot_arm_0060.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoops_the_Basketball_Robot.JPG"
+    },
+    {
+      "id": 61,
+      "file_name": "robot_arm_0061.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_designing_a_robotic_prototype.jpg"
+    },
+    {
+      "id": 62,
+      "file_name": "robot_arm_0062.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_designing_robotic_tic_tac_toe.jpg"
+    },
+    {
+      "id": 63,
+      "file_name": "robot_arm_0063.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA.jpg"
+    },
+    {
+      "id": 64,
+      "file_name": "robot_arm_0064.jpg",
+      "width": 1280,
+      "height": 918,
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_and_Victoria_Siegel_creating_a_robotic_prototype.jpg"
+    },
+    {
+      "id": 65,
+      "file_name": "robot_arm_0065.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_Team_with_the_ISS_Space_Station_17ft_long_Robot_Arm_they_made_for_NASA.jpg"
+    },
+    {
+      "id": 66,
+      "file_name": "robot_arm_0066.jpg",
+      "width": 1280,
+      "height": 845,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor)_(21648085853).jpg"
+    },
+    {
+      "id": 67,
+      "file_name": "robot_arm_0067.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_2.jpg"
+    },
+    {
+      "id": 68,
+      "file_name": "robot_arm_0068.jpg",
+      "width": 1280,
+      "height": 858,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_3.jpg"
+    },
+    {
+      "id": 69,
+      "file_name": "robot_arm_0069.jpg",
+      "width": 1280,
+      "height": 854,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_4.jpg"
+    },
+    {
+      "id": 70,
+      "file_name": "robot_arm_0070.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_5.jpg"
+    },
+    {
+      "id": 71,
+      "file_name": "robot_arm_0071.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_Leona_Amarga_7.jpg"
+    },
+    {
+      "id": 72,
+      "file_name": "robot_arm_0072.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor_concolor)_female_and_Torres_del_Paine_NP.jpg"
+    },
+    {
+      "id": 73,
+      "file_name": "robot_arm_0073.jpg",
+      "width": 1280,
+      "height": 741,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_A74348520250105.jpg"
+    },
+    {
+      "id": 74,
+      "file_name": "robot_arm_0074.jpg",
+      "width": 1280,
+      "height": 1513,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_puma_1.JPG"
+    },
+    {
+      "id": 75,
+      "file_name": "robot_arm_0075.jpg",
+      "width": 1280,
+      "height": 994,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_puma_2.JPG"
+    },
+    {
+      "id": 76,
+      "file_name": "robot_arm_0076.jpg",
+      "width": 1280,
+      "height": 1172,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_puma_3.JPG"
+    },
+    {
+      "id": 77,
+      "file_name": "robot_arm_0077.jpg",
+      "width": 1280,
+      "height": 791,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_puma_4.JPG"
+    },
+    {
+      "id": 78,
+      "file_name": "robot_arm_0078.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_stanleyana_-_Texas_Park_-_Lanzarote_-PC06.jpg"
+    },
+    {
+      "id": 79,
+      "file_name": "robot_arm_0079.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_stanleyana_-_Texas_Park_-_Lanzarote_-PC08.jpg"
+    },
+    {
+      "id": 80,
+      "file_name": "robot_arm_0080.jpg",
+      "width": 1280,
+      "height": 834,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_no._178.jpg"
+    },
+    {
+      "id": 81,
+      "file_name": "robot_arm_0081.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scheinman_MIT_Arm.agr.jpg"
+    },
+    {
+      "id": 82,
+      "file_name": "robot_arm_0082.jpg",
+      "width": 1280,
+      "height": 720,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tour4_Spoetzl_Brewery_Shiner_Texas_2024.jpg"
+    },
+    {
+      "id": 83,
+      "file_name": "robot_arm_0083.jpg",
+      "width": 1280,
+      "height": 1708,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Victor_Scheinman_at_MIT_Museum.agr.jpg"
+    },
+    {
+      "id": 84,
+      "file_name": "robot_arm_0084.jpg",
+      "width": 1280,
+      "height": 608,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1981-1984_Puma_GTI_Coup%C3%A9.jpg"
+    },
+    {
+      "id": 85,
+      "file_name": "robot_arm_0085.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_telepresence_robot_made_from_scrap.jpg"
+    },
+    {
+      "id": 86,
+      "file_name": "robot_arm_0086.jpg",
+      "width": 1280,
+      "height": 1028,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elsendorf_Puma_Outlet_Luftbild-20220815-RM-153722.jpg"
+    },
+    {
+      "id": 87,
+      "file_name": "robot_arm_0087.jpg",
+      "width": 1280,
+      "height": 856,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Autofr%C3%BChling_Ulm_2025_DSC_8717.jpg"
+    },
+    {
+      "id": 88,
+      "file_name": "robot_arm_0088.jpg",
+      "width": 1280,
+      "height": 866,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_IAA_2025_DSC_2052.jpg"
+    },
+    {
+      "id": 89,
+      "file_name": "robot_arm_0089.jpg",
+      "width": 1280,
+      "height": 731,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_IMG_3836.jpg"
+    },
+    {
+      "id": 90,
+      "file_name": "robot_arm_0090.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_09.jpg"
+    },
+    {
+      "id": 91,
+      "file_name": "robot_arm_0091.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_10.jpg"
+    },
+    {
+      "id": 92,
+      "file_name": "robot_arm_0092.jpg",
+      "width": 1280,
+      "height": 854,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Modern_industrial_robot_in_action_during_a_technology_exhibition_in_a_large_hall.jpg"
+    },
+    {
+      "id": 93,
+      "file_name": "robot_arm_0093.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma-Portrait.jpg"
+    },
+    {
+      "id": 94,
+      "file_name": "robot_arm_0094.jpg",
+      "width": 1280,
+      "height": 1600,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(205773461).jpeg"
+    },
+    {
+      "id": 95,
+      "file_name": "robot_arm_0095.jpg",
+      "width": 1280,
+      "height": 843,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor)_(22082108109).jpg"
+    },
+    {
+      "id": 96,
+      "file_name": "robot_arm_0096.jpg",
+      "width": 1280,
+      "height": 947,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor)_at_the_Rio_Doce_state_park_001.png"
+    },
+    {
+      "id": 97,
+      "file_name": "robot_arm_0097.jpg",
+      "width": 1280,
+      "height": 1024,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_3172043100.jpg"
+    },
+    {
+      "id": 98,
+      "file_name": "robot_arm_0098.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4256288545.jpg"
+    },
+    {
+      "id": 99,
+      "file_name": "robot_arm_0099.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4256291155.jpg"
+    },
+    {
+      "id": 100,
+      "file_name": "robot_arm_0100.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4256392845.jpg"
+    },
+    {
+      "id": 101,
+      "file_name": "robot_arm_0101.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4257108968.jpg"
+    },
+    {
+      "id": 102,
+      "file_name": "robot_arm_0102.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_49044464307.jpg"
+    },
+    {
+      "id": 103,
+      "file_name": "robot_arm_0103.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_12.jpg"
+    },
+    {
+      "id": 104,
+      "file_name": "robot_arm_0104.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Concolor_Cabrerae.jpg"
+    },
+    {
+      "id": 105,
+      "file_name": "robot_arm_0105.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Evospeed.JPG"
+    },
+    {
+      "id": 106,
+      "file_name": "robot_arm_0106.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Sleeping.jpg"
+    },
+    {
+      "id": 107,
+      "file_name": "robot_arm_0107.jpg",
+      "width": 1280,
+      "height": 1935,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_auf_Baum.jpg"
+    },
+    {
+      "id": 108,
+      "file_name": "robot_arm_0108.jpg",
+      "width": 1280,
+      "height": 1024,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_coryi.jpg"
+    },
+    {
+      "id": 109,
+      "file_name": "robot_arm_0109.jpg",
+      "width": 1280,
+      "height": 1891,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_head.jpg"
+    },
+    {
+      "id": 110,
+      "file_name": "robot_arm_0110.jpg",
+      "width": 1280,
+      "height": 1628,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_puma_5.JPG"
+    },
+    {
+      "id": 111,
+      "file_name": "robot_arm_0111.jpg",
+      "width": 1280,
+      "height": 937,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_yagouaroundi.jpg"
+    },
+    {
+      "id": 112,
+      "file_name": "robot_arm_0112.jpg",
+      "width": 1280,
+      "height": 619,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sch%C3%BCtzenpanzer_Puma.jpg"
+    },
+    {
+      "id": 113,
+      "file_name": "robot_arm_0113.jpg",
+      "width": 1280,
+      "height": 936,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sch%C3%BCtzenpanzer_Puma_(Kampfraum).jpg"
+    },
+    {
+      "id": 114,
+      "file_name": "robot_arm_0114.jpg",
+      "width": 1280,
+      "height": 2503,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snow-puma_puma_des_neiges.jpg"
+    },
+    {
+      "id": 115,
+      "file_name": "robot_arm_0115.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stalking_Puma_(13728390364).jpg"
+    },
+    {
+      "id": 116,
+      "file_name": "robot_arm_0116.jpg",
+      "width": 1280,
+      "height": 596,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_geologic_map_of_the_Moon_at_1-2.5M_scale.png"
+    },
+    {
+      "id": 117,
+      "file_name": "robot_arm_0117.jpg",
+      "width": 1280,
+      "height": 840,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wild_puma_panther.jpg"
+    },
+    {
+      "id": 118,
+      "file_name": "robot_arm_0118.jpg",
+      "width": 1280,
+      "height": 783,
+      "source_url": "https://commons.wikimedia.org/wiki/File:1997_Ford_Puma_Racing_Puma_1.7_1.jpg"
+    },
+    {
+      "id": 119,
+      "file_name": "robot_arm_0119.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:AS332TH06-Super-Puma-at-RAF-Fairford-0001c_(19216776653).jpg"
+    },
+    {
+      "id": 120,
+      "file_name": "robot_arm_0120.jpg",
+      "width": 1280,
+      "height": 891,
+      "source_url": "https://commons.wikimedia.org/wiki/File:AVR_Puma%2B.jpg"
+    },
+    {
+      "id": 121,
+      "file_name": "robot_arm_0121.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_Siegel_with_a_3_finger_robot_arm.jpg"
+    },
+    {
+      "id": 122,
+      "file_name": "robot_arm_0122.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cougar_Puma_(8454549269).jpg"
+    },
+    {
+      "id": 123,
+      "file_name": "robot_arm_0123.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cougar_Puma_(8455642634).jpg"
+    },
+    {
+      "id": 124,
+      "file_name": "robot_arm_0124.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crouching_Puma_(13728011803).jpg"
+    },
+    {
+      "id": 125,
+      "file_name": "robot_arm_0125.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_11.jpg"
+    },
+    {
+      "id": 126,
+      "file_name": "robot_arm_0126.jpg",
+      "width": 1280,
+      "height": 1912,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panther_puma_animal_puma_concolor_coryi.jpg"
+    },
+    {
+      "id": 127,
+      "file_name": "robot_arm_0127.jpg",
+      "width": 1280,
+      "height": 640,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma-Messer.jpg"
+    },
+    {
+      "id": 128,
+      "file_name": "robot_arm_0128.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma-herzogenaurach.JPG"
+    },
+    {
+      "id": 129,
+      "file_name": "robot_arm_0129.jpg",
+      "width": 1280,
+      "height": 617,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(188690121).jpg"
+    },
+    {
+      "id": 130,
+      "file_name": "robot_arm_0130.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(5746657289).jpg"
+    },
+    {
+      "id": 131,
+      "file_name": "robot_arm_0131.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Museumsexponat).jpg"
+    },
+    {
+      "id": 132,
+      "file_name": "robot_arm_0132.jpg",
+      "width": 1280,
+      "height": 800,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_(Puma_concolor)_Zoo_Salzburg_2014_b.jpg"
+    },
+    {
+      "id": 133,
+      "file_name": "robot_arm_0133.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_14584903263.jpg"
+    },
+    {
+      "id": 134,
+      "file_name": "robot_arm_0134.jpg",
+      "width": 1280,
+      "height": 958,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_3759255501.jpg"
+    },
+    {
+      "id": 135,
+      "file_name": "robot_arm_0135.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4256322433.jpg"
+    },
+    {
+      "id": 136,
+      "file_name": "robot_arm_0136.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_4711420681.jpg"
+    },
+    {
+      "id": 137,
+      "file_name": "robot_arm_0137.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_49043749293.jpg"
+    },
+    {
+      "id": 138,
+      "file_name": "robot_arm_0138.jpg",
+      "width": 1280,
+      "height": 1920,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_49043749878.jpg"
+    },
+    {
+      "id": 139,
+      "file_name": "robot_arm_0139.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_-_49044460472.jpg"
+    },
+    {
+      "id": 140,
+      "file_name": "robot_arm_0140.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_13.jpg"
+    },
+    {
+      "id": 141,
+      "file_name": "robot_arm_0141.jpg",
+      "width": 1280,
+      "height": 813,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Clyde.jpg"
+    },
+    {
+      "id": 142,
+      "file_name": "robot_arm_0142.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Evopower_Goalkeeper_vs._Puma_Furio_Racing.JPG"
+    },
+    {
+      "id": 143,
+      "file_name": "robot_arm_0143.jpg",
+      "width": 1280,
+      "height": 1707,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Furio_dan_Puma_Avanti_2.jpg"
+    },
+    {
+      "id": 144,
+      "file_name": "robot_arm_0144.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Munition.jpg"
+    },
+    {
+      "id": 145,
+      "file_name": "robot_arm_0145.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Mural_(8263501027).jpg"
+    },
+    {
+      "id": 146,
+      "file_name": "robot_arm_0146.jpg",
+      "width": 1280,
+      "height": 853,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Parque_Leyendas.jpg"
+    },
+    {
+      "id": 147,
+      "file_name": "robot_arm_0147.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_Smash_BVB.JPG"
+    },
+    {
+      "id": 148,
+      "file_name": "robot_arm_0148.jpg",
+      "width": 1280,
+      "height": 893,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_beauval_07.JPG"
+    },
+    {
+      "id": 149,
+      "file_name": "robot_arm_0149.jpg",
+      "width": 1280,
+      "height": 960,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_concolor_P.cornelle.JPG"
+    },
+    {
+      "id": 150,
+      "file_name": "robot_arm_0150.jpg",
+      "width": 1280,
+      "height": 852,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puma_en_captivit%C3%A9.JPG"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        2.47,
+        2.01,
+        864.78,
+        842.72
+      ],
+      "area": 728766.74,
+      "iscrowd": 0,
+      "score": 0.35337,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        3.03,
+        2.23,
+        1076.38,
+        842.68
+      ],
+      "area": 907047.81,
+      "iscrowd": 0,
+      "score": 0.39486,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 3,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        860.85,
+        206.05,
+        224.89,
+        346.24
+      ],
+      "area": 77864.58,
+      "iscrowd": 0,
+      "score": 0.29459,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 4,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        860.87,
+        205.87,
+        225.12,
+        346.98
+      ],
+      "area": 78113.22,
+      "iscrowd": 0,
+      "score": 0.39998,
+      "label": "robot arm"
+    },
+    {
+      "id": 5,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        3.27,
+        2.67,
+        856.27,
+        841.55
+      ],
+      "area": 720594.11,
+      "iscrowd": 0,
+      "score": 0.28688,
+      "label": "robot arm"
+    },
+    {
+      "id": 6,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        42.79,
+        74.47,
+        1192.52,
+        591.5
+      ],
+      "area": 705377.08,
+      "iscrowd": 0,
+      "score": 0.46604,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 7,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        42.95,
+        75.33,
+        1191.48,
+        590.53
+      ],
+      "area": 703608.75,
+      "iscrowd": 0,
+      "score": 0.37226,
+      "label": "robot arm"
+    },
+    {
+      "id": 8,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        53.7,
+        64.56,
+        1175.84,
+        597.04
+      ],
+      "area": 702021.71,
+      "iscrowd": 0,
+      "score": 0.50017,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 9,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        54.34,
+        65.68,
+        1174.56,
+        595.49
+      ],
+      "area": 699437.66,
+      "iscrowd": 0,
+      "score": 0.38165,
+      "label": "robot arm"
+    },
+    {
+      "id": 10,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        4.86,
+        320.14,
+        804.28,
+        841.81
+      ],
+      "area": 677056.28,
+      "iscrowd": 0,
+      "score": 0.46,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 11,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        4.84,
+        316.38,
+        806.02,
+        1138.07
+      ],
+      "area": 917312.26,
+      "iscrowd": 0,
+      "score": 0.25241,
+      "label": "industrial robotic"
+    },
+    {
+      "id": 12,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        711.41,
+        297.32,
+        562.86,
+        726.03
+      ],
+      "area": 408654.47,
+      "iscrowd": 0,
+      "score": 0.32923,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 13,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        5.15,
+        292.11,
+        1267.56,
+        1156.55
+      ],
+      "area": 1466003.32,
+      "iscrowd": 0,
+      "score": 0.29407,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 14,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        162.85,
+        81.2,
+        883.34,
+        531.49
+      ],
+      "area": 469484.26,
+      "iscrowd": 0,
+      "score": 0.37664,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 15,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        164.45,
+        82.03,
+        882.05,
+        458.59
+      ],
+      "area": 404498.32,
+      "iscrowd": 0,
+      "score": 0.41255,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 16,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        691.83,
+        3.21,
+        585.05,
+        670.91
+      ],
+      "area": 392517.13,
+      "iscrowd": 0,
+      "score": 0.33683,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 17,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        154.61,
+        318.9,
+        145.49,
+        235.01
+      ],
+      "area": 34190.64,
+      "iscrowd": 0,
+      "score": 0.29913,
+      "label": "robot arm"
+    },
+    {
+      "id": 18,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        705.49,
+        1.74,
+        248.28,
+        420.24
+      ],
+      "area": 104336.23,
+      "iscrowd": 0,
+      "score": 0.30086,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 19,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        705.54,
+        1.77,
+        248.13,
+        419.49
+      ],
+      "area": 104086.54,
+      "iscrowd": 0,
+      "score": 0.29038,
+      "label": "robot arm"
+    },
+    {
+      "id": 20,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        700.24,
+        2.07,
+        576.15,
+        554.19
+      ],
+      "area": 319295.88,
+      "iscrowd": 0,
+      "score": 0.29831,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 21,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        332.09,
+        198.62,
+        292.95,
+        478.46
+      ],
+      "area": 140164.53,
+      "iscrowd": 0,
+      "score": 0.38099,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 22,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        376.53,
+        491.55,
+        250.13,
+        182.96
+      ],
+      "area": 45763.86,
+      "iscrowd": 0,
+      "score": 0.29441,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 23,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        466.32,
+        510.99,
+        162.32,
+        164.35
+      ],
+      "area": 26677.24,
+      "iscrowd": 0,
+      "score": 0.26014,
+      "label": "robot arm"
+    },
+    {
+      "id": 24,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        151.77,
+        460.5,
+        732.41,
+        387.7
+      ],
+      "area": 283954.02,
+      "iscrowd": 0,
+      "score": 0.32316,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 25,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        675.0,
+        173.2,
+        426.13,
+        377.81
+      ],
+      "area": 160996.24,
+      "iscrowd": 0,
+      "score": 0.28514,
+      "label": "robot arm"
+    },
+    {
+      "id": 26,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        587.02,
+        477.61,
+        275.94,
+        277.09
+      ],
+      "area": 76462.02,
+      "iscrowd": 0,
+      "score": 0.2532,
+      "label": "robotic"
+    },
+    {
+      "id": 27,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        778.86,
+        244.37,
+        490.49,
+        1138.34
+      ],
+      "area": 558344.64,
+      "iscrowd": 0,
+      "score": 0.32747,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 28,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        6.44,
+        213.38,
+        1259.51,
+        1292.18
+      ],
+      "area": 1627503.95,
+      "iscrowd": 0,
+      "score": 0.30831,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 29,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        304.16,
+        333.9,
+        329.31,
+        595.92
+      ],
+      "area": 196243.87,
+      "iscrowd": 0,
+      "score": 0.3513,
+      "label": "robot arm"
+    },
+    {
+      "id": 30,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        300.65,
+        248.92,
+        336.03,
+        686.87
+      ],
+      "area": 230811.46,
+      "iscrowd": 0,
+      "score": 0.28419,
+      "label": "robot arm"
+    },
+    {
+      "id": 31,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        461.51,
+        220.77,
+        812.27,
+        1221.02
+      ],
+      "area": 991803.68,
+      "iscrowd": 0,
+      "score": 0.39892,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 32,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        90.54,
+        216.4,
+        1179.17,
+        1222.01
+      ],
+      "area": 1440958.35,
+      "iscrowd": 0,
+      "score": 0.35421,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 33,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        89.08,
+        359.47,
+        421.62,
+        489.1
+      ],
+      "area": 206212.44,
+      "iscrowd": 0,
+      "score": 0.29435,
+      "label": "robot arm"
+    },
+    {
+      "id": 34,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        123.86,
+        481.17,
+        546.78,
+        877.55
+      ],
+      "area": 479822.06,
+      "iscrowd": 0,
+      "score": 0.35632,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 35,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        385.16,
+        479.62,
+        294.67,
+        407.82
+      ],
+      "area": 120172.92,
+      "iscrowd": 0,
+      "score": 0.34255,
+      "label": "robot arm"
+    },
+    {
+      "id": 36,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        783.65,
+        327.98,
+        401.25,
+        936.57
+      ],
+      "area": 375798.17,
+      "iscrowd": 0,
+      "score": 0.2779,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 37,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        590.66,
+        310.2,
+        366.95,
+        1030.72
+      ],
+      "area": 378221.46,
+      "iscrowd": 0,
+      "score": 0.26861,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 38,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        621.74,
+        312.12,
+        563.2,
+        955.6
+      ],
+      "area": 538194.56,
+      "iscrowd": 0,
+      "score": 0.26324,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 39,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        289.77,
+        89.18,
+        668.99,
+        1503.94
+      ],
+      "area": 1006119.98,
+      "iscrowd": 0,
+      "score": 0.65679,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 40,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        296.2,
+        91.41,
+        655.22,
+        960.0
+      ],
+      "area": 629008.82,
+      "iscrowd": 0,
+      "score": 0.28851,
+      "label": "robot arm"
+    },
+    {
+      "id": 41,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        293.94,
+        196.15,
+        400.01,
+        813.82
+      ],
+      "area": 325533.81,
+      "iscrowd": 0,
+      "score": 0.27216,
+      "label": "robot arm"
+    },
+    {
+      "id": 42,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        108.25,
+        56.12,
+        1032.6,
+        763.64
+      ],
+      "area": 788541.37,
+      "iscrowd": 0,
+      "score": 0.72497,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 43,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        110.97,
+        70.45,
+        690.64,
+        658.27
+      ],
+      "area": 454629.04,
+      "iscrowd": 0,
+      "score": 0.28828,
+      "label": "robot arm"
+    },
+    {
+      "id": 44,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        549.67,
+        60.18,
+        590.26,
+        756.37
+      ],
+      "area": 446451.74,
+      "iscrowd": 0,
+      "score": 0.30113,
+      "label": "robot arm"
+    },
+    {
+      "id": 45,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        55.49,
+        371.4,
+        1122.96,
+        316.79
+      ],
+      "area": 355737.22,
+      "iscrowd": 0,
+      "score": 0.60253,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 46,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        57.2,
+        372.4,
+        1119.91,
+        312.11
+      ],
+      "area": 349535.38,
+      "iscrowd": 0,
+      "score": 0.2911,
+      "label": "robot arm"
+    },
+    {
+      "id": 47,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        55.57,
+        366.93,
+        1124.54,
+        585.43
+      ],
+      "area": 658335.21,
+      "iscrowd": 0,
+      "score": 0.25066,
+      "label": "robotic"
+    },
+    {
+      "id": 48,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        56.39,
+        374.19,
+        484.64,
+        310.39
+      ],
+      "area": 150427.1,
+      "iscrowd": 0,
+      "score": 0.27279,
+      "label": "robot arm"
+    },
+    {
+      "id": 49,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        633.57,
+        452.37,
+        546.07,
+        167.96
+      ],
+      "area": 91714.68,
+      "iscrowd": 0,
+      "score": 0.27063,
+      "label": "robot arm"
+    },
+    {
+      "id": 50,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        274.02,
+        181.55,
+        630.84,
+        1338.7
+      ],
+      "area": 844512.95,
+      "iscrowd": 0,
+      "score": 0.77635,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 51,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        279.13,
+        235.93,
+        748.91,
+        1196.35
+      ],
+      "area": 895965.24,
+      "iscrowd": 0,
+      "score": 0.72411,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 52,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        440.94,
+        999.71,
+        585.7,
+        430.82
+      ],
+      "area": 252333.95,
+      "iscrowd": 0,
+      "score": 0.38301,
+      "label": "robot arm"
+    },
+    {
+      "id": 53,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        278.51,
+        234.93,
+        669.47,
+        325.31
+      ],
+      "area": 217784.73,
+      "iscrowd": 0,
+      "score": 0.36945,
+      "label": "robot arm"
+    },
+    {
+      "id": 54,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        233.62,
+        166.05,
+        924.39,
+        925.07
+      ],
+      "area": 855126.99,
+      "iscrowd": 0,
+      "score": 0.77017,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 55,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        818.6,
+        687.2,
+        340.37,
+        314.44
+      ],
+      "area": 107027.74,
+      "iscrowd": 0,
+      "score": 0.29103,
+      "label": "robot arm"
+    },
+    {
+      "id": 56,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        234.1,
+        773.44,
+        546.74,
+        310.24
+      ],
+      "area": 169620.83,
+      "iscrowd": 0,
+      "score": 0.26585,
+      "label": "arm"
+    },
+    {
+      "id": 57,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        565.53,
+        166.79,
+        590.93,
+        838.7
+      ],
+      "area": 495611.79,
+      "iscrowd": 0,
+      "score": 0.29655,
+      "label": "robot arm"
+    },
+    {
+      "id": 58,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        366.77,
+        384.51,
+        667.7,
+        794.28
+      ],
+      "area": 530345.85,
+      "iscrowd": 0,
+      "score": 0.67587,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 59,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        530.57,
+        869.8,
+        467.9,
+        292.87
+      ],
+      "area": 137031.91,
+      "iscrowd": 0,
+      "score": 0.36843,
+      "label": "robot arm"
+    },
+    {
+      "id": 60,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        367.34,
+        385.95,
+        564.59,
+        208.17
+      ],
+      "area": 117532.81,
+      "iscrowd": 0,
+      "score": 0.34692,
+      "label": "robot arm"
+    },
+    {
+      "id": 61,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        263.78,
+        305.69,
+        764.08,
+        897.42
+      ],
+      "area": 685695.77,
+      "iscrowd": 0,
+      "score": 0.74288,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 62,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        338.74,
+        334.72,
+        430.77,
+        783.57
+      ],
+      "area": 337539.01,
+      "iscrowd": 0,
+      "score": 0.34802,
+      "label": "robot arm"
+    },
+    {
+      "id": 63,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        346.89,
+        312.65,
+        670.51,
+        788.68
+      ],
+      "area": 528815.09,
+      "iscrowd": 0,
+      "score": 0.25156,
+      "label": "arm"
+    },
+    {
+      "id": 64,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        269.01,
+        317.39,
+        514.1,
+        876.49
+      ],
+      "area": 450600.5,
+      "iscrowd": 0,
+      "score": 0.274,
+      "label": "robot arm"
+    },
+    {
+      "id": 65,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        263.29,
+        318.1,
+        682.65,
+        911.92
+      ],
+      "area": 622526.65,
+      "iscrowd": 0,
+      "score": 0.76327,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 66,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        263.83,
+        319.38,
+        589.11,
+        497.33
+      ],
+      "area": 292982.12,
+      "iscrowd": 0,
+      "score": 0.37907,
+      "label": "robot arm"
+    },
+    {
+      "id": 67,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        452.83,
+        892.91,
+        487.51,
+        332.49
+      ],
+      "area": 162091.65,
+      "iscrowd": 0,
+      "score": 0.31175,
+      "label": "robot arm"
+    },
+    {
+      "id": 68,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        271.79,
+        249.01,
+        857.63,
+        1024.46
+      ],
+      "area": 878607.66,
+      "iscrowd": 0,
+      "score": 0.69775,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 69,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        273.07,
+        251.31,
+        566.36,
+        962.15
+      ],
+      "area": 544917.81,
+      "iscrowd": 0,
+      "score": 0.39047,
+      "label": "robot arm"
+    },
+    {
+      "id": 70,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        389.71,
+        252.73,
+        451.33,
+        697.84
+      ],
+      "area": 314959.8,
+      "iscrowd": 0,
+      "score": 0.2659,
+      "label": "robot arm"
+    },
+    {
+      "id": 71,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        70.88,
+        84.74,
+        902.02,
+        1038.66
+      ],
+      "area": 936895.93,
+      "iscrowd": 0,
+      "score": 0.70199,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 72,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        407.56,
+        90.99,
+        565.1,
+        1030.86
+      ],
+      "area": 582542.46,
+      "iscrowd": 0,
+      "score": 0.29522,
+      "label": "robot arm"
+    },
+    {
+      "id": 73,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        70.84,
+        90.34,
+        599.39,
+        796.45
+      ],
+      "area": 477389.6,
+      "iscrowd": 0,
+      "score": 0.28094,
+      "label": "robot arm"
+    },
+    {
+      "id": 74,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        138.6,
+        308.63,
+        896.81,
+        1095.72
+      ],
+      "area": 982650.47,
+      "iscrowd": 0,
+      "score": 0.73945,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 75,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        137.99,
+        319.75,
+        566.63,
+        630.67
+      ],
+      "area": 357355.27,
+      "iscrowd": 0,
+      "score": 0.35133,
+      "label": "robot arm"
+    },
+    {
+      "id": 76,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        438.87,
+        333.26,
+        591.4,
+        1066.43
+      ],
+      "area": 630687.96,
+      "iscrowd": 0,
+      "score": 0.25572,
+      "label": "robot arm"
+    },
+    {
+      "id": 77,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        100.18,
+        218.59,
+        865.75,
+        1042.24
+      ],
+      "area": 902320.64,
+      "iscrowd": 0,
+      "score": 0.67088,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 78,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        397.14,
+        231.64,
+        565.18,
+        1025.84
+      ],
+      "area": 579781.91,
+      "iscrowd": 0,
+      "score": 0.27138,
+      "label": "robot arm"
+    },
+    {
+      "id": 79,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        100.39,
+        227.61,
+        549.79,
+        692.32
+      ],
+      "area": 380631.52,
+      "iscrowd": 0,
+      "score": 0.30897,
+      "label": "robot arm"
+    },
+    {
+      "id": 80,
+      "image_id": 25,
+      "category_id": 1,
+      "bbox": [
+        115.61,
+        63.86,
+        475.29,
+        1000.82
+      ],
+      "area": 475676.96,
+      "iscrowd": 0,
+      "score": 0.77407,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 81,
+      "image_id": 25,
+      "category_id": 1,
+      "bbox": [
+        223.97,
+        76.87,
+        362.92,
+        984.29
+      ],
+      "area": 357219.29,
+      "iscrowd": 0,
+      "score": 0.25206,
+      "label": "arm"
+    },
+    {
+      "id": 82,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        20.04,
+        128.42,
+        629.25,
+        1318.7
+      ],
+      "area": 829783.88,
+      "iscrowd": 0,
+      "score": 0.67975,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 83,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        24.96,
+        130.07,
+        617.63,
+        786.43
+      ],
+      "area": 485725.01,
+      "iscrowd": 0,
+      "score": 0.27735,
+      "label": "robot arm"
+    },
+    {
+      "id": 84,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        18.88,
+        198.29,
+        344.64,
+        622.0
+      ],
+      "area": 214368.22,
+      "iscrowd": 0,
+      "score": 0.25309,
+      "label": "robot arm"
+    },
+    {
+      "id": 85,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        19.77,
+        130.8,
+        497.1,
+        692.79
+      ],
+      "area": 344386.84,
+      "iscrowd": 0,
+      "score": 0.31245,
+      "label": "robot arm"
+    },
+    {
+      "id": 86,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        410.27,
+        61.84,
+        410.75,
+        571.65
+      ],
+      "area": 234802.98,
+      "iscrowd": 0,
+      "score": 0.40088,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 87,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        390.61,
+        61.88,
+        430.26,
+        796.51
+      ],
+      "area": 342704.31,
+      "iscrowd": 0,
+      "score": 0.39356,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 88,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        396.69,
+        70.06,
+        447.93,
+        528.16
+      ],
+      "area": 236579.62,
+      "iscrowd": 0,
+      "score": 0.7426,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 89,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        254.06,
+        145.52,
+        340.95,
+        307.48
+      ],
+      "area": 104836.25,
+      "iscrowd": 0,
+      "score": 0.34013,
+      "label": "robot arm"
+    },
+    {
+      "id": 90,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        191.76,
+        42.16,
+        1080.13,
+        801.62
+      ],
+      "area": 865845.06,
+      "iscrowd": 0,
+      "score": 0.43396,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 91,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        192.58,
+        42.81,
+        1079.72,
+        800.32
+      ],
+      "area": 864122.79,
+      "iscrowd": 0,
+      "score": 0.36567,
+      "label": "robot arm"
+    },
+    {
+      "id": 92,
+      "image_id": 30,
+      "category_id": 1,
+      "bbox": [
+        418.98,
+        246.56,
+        734.17,
+        455.01
+      ],
+      "area": 334059.74,
+      "iscrowd": 0,
+      "score": 0.34386,
+      "label": "robot arm"
+    },
+    {
+      "id": 93,
+      "image_id": 30,
+      "category_id": 1,
+      "bbox": [
+        418.57,
+        246.7,
+        730.67,
+        455.26
+      ],
+      "area": 332647.64,
+      "iscrowd": 0,
+      "score": 0.55717,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 94,
+      "image_id": 31,
+      "category_id": 1,
+      "bbox": [
+        12.82,
+        5.38,
+        849.09,
+        1269.58
+      ],
+      "area": 1077984.27,
+      "iscrowd": 0,
+      "score": 0.39672,
+      "label": "robot arm"
+    },
+    {
+      "id": 95,
+      "image_id": 31,
+      "category_id": 1,
+      "bbox": [
+        8.37,
+        3.68,
+        855.61,
+        1271.64
+      ],
+      "area": 1088024.68,
+      "iscrowd": 0,
+      "score": 0.50171,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 96,
+      "image_id": 31,
+      "category_id": 1,
+      "bbox": [
+        45.93,
+        156.57,
+        811.14,
+        1117.13
+      ],
+      "area": 906155.64,
+      "iscrowd": 0,
+      "score": 0.34148,
+      "label": "robot arm"
+    },
+    {
+      "id": 97,
+      "image_id": 32,
+      "category_id": 1,
+      "bbox": [
+        195.05,
+        325.34,
+        994.35,
+        351.29
+      ],
+      "area": 349307.73,
+      "iscrowd": 0,
+      "score": 0.3237,
+      "label": "robot arm"
+    },
+    {
+      "id": 98,
+      "image_id": 32,
+      "category_id": 1,
+      "bbox": [
+        193.7,
+        323.94,
+        996.17,
+        354.24
+      ],
+      "area": 352885.68,
+      "iscrowd": 0,
+      "score": 0.6024,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 99,
+      "image_id": 32,
+      "category_id": 1,
+      "bbox": [
+        859.99,
+        448.9,
+        329.0,
+        227.6
+      ],
+      "area": 74878.17,
+      "iscrowd": 0,
+      "score": 0.34237,
+      "label": "robot arm"
+    },
+    {
+      "id": 100,
+      "image_id": 32,
+      "category_id": 1,
+      "bbox": [
+        850.37,
+        404.18,
+        338.59,
+        272.55
+      ],
+      "area": 92283.51,
+      "iscrowd": 0,
+      "score": 0.31169,
+      "label": "robot arm"
+    },
+    {
+      "id": 101,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        410.02,
+        204.45,
+        825.5,
+        757.97
+      ],
+      "area": 625709.49,
+      "iscrowd": 0,
+      "score": 0.32744,
+      "label": "robot arm"
+    },
+    {
+      "id": 102,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        184.41,
+        196.56,
+        1052.67,
+        767.99
+      ],
+      "area": 808436.99,
+      "iscrowd": 0,
+      "score": 0.40772,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 103,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        181.49,
+        192.61,
+        1057.54,
+        1207.7
+      ],
+      "area": 1277194.1,
+      "iscrowd": 0,
+      "score": 0.26007,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 104,
+      "image_id": 34,
+      "category_id": 1,
+      "bbox": [
+        572.74,
+        87.46,
+        668.34,
+        479.36
+      ],
+      "area": 320374.86,
+      "iscrowd": 0,
+      "score": 0.32724,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 105,
+      "image_id": 34,
+      "category_id": 1,
+      "bbox": [
+        18.21,
+        77.79,
+        683.98,
+        398.74
+      ],
+      "area": 272725.41,
+      "iscrowd": 0,
+      "score": 0.42011,
+      "label": "robot arm"
+    },
+    {
+      "id": 106,
+      "image_id": 34,
+      "category_id": 1,
+      "bbox": [
+        473.33,
+        85.35,
+        773.45,
+        482.31
+      ],
+      "area": 373043.14,
+      "iscrowd": 0,
+      "score": 0.28527,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 107,
+      "image_id": 34,
+      "category_id": 1,
+      "bbox": [
+        656.35,
+        392.2,
+        541.24,
+        174.81
+      ],
+      "area": 94615.79,
+      "iscrowd": 0,
+      "score": 0.25406,
+      "label": "robot arm"
+    },
+    {
+      "id": 108,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        400.64,
+        675.09,
+        588.07,
+        593.01
+      ],
+      "area": 348734.69,
+      "iscrowd": 0,
+      "score": 0.33415,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 109,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        7.19,
+        1480.32,
+        433.42,
+        350.69
+      ],
+      "area": 151993.24,
+      "iscrowd": 0,
+      "score": 0.31383,
+      "label": "robot arm"
+    },
+    {
+      "id": 110,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        404.01,
+        127.37,
+        871.7,
+        1589.18
+      ],
+      "area": 1385293.68,
+      "iscrowd": 0,
+      "score": 0.28627,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 111,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        400.72,
+        127.68,
+        873.85,
+        1143.95
+      ],
+      "area": 999641.4,
+      "iscrowd": 0,
+      "score": 0.25288,
+      "label": "robotic arm"
+    },
+    {
+      "id": 112,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        5.88,
+        4.25,
+        1267.89,
+        771.99
+      ],
+      "area": 978791.61,
+      "iscrowd": 0,
+      "score": 0.46111,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 113,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        5.89,
+        5.14,
+        1267.71,
+        771.25
+      ],
+      "area": 977728.85,
+      "iscrowd": 0,
+      "score": 0.25197,
+      "label": "robot"
+    },
+    {
+      "id": 114,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        179.68,
+        13.15,
+        838.2,
+        832.38
+      ],
+      "area": 697699.66,
+      "iscrowd": 0,
+      "score": 0.7136,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 115,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        189.4,
+        12.75,
+        710.09,
+        452.26
+      ],
+      "area": 321145.57,
+      "iscrowd": 0,
+      "score": 0.33413,
+      "label": "robot arm"
+    },
+    {
+      "id": 116,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        124.3,
+        226.77,
+        221.55,
+        452.74
+      ],
+      "area": 100305.87,
+      "iscrowd": 0,
+      "score": 0.29629,
+      "label": "robot arm"
+    },
+    {
+      "id": 117,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        432.45,
+        16.62,
+        462.49,
+        444.47
+      ],
+      "area": 205563.39,
+      "iscrowd": 0,
+      "score": 0.25372,
+      "label": "arm"
+    },
+    {
+      "id": 118,
+      "image_id": 38,
+      "category_id": 1,
+      "bbox": [
+        195.11,
+        26.14,
+        944.15,
+        599.11
+      ],
+      "area": 565653.76,
+      "iscrowd": 0,
+      "score": 0.467,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 119,
+      "image_id": 38,
+      "category_id": 1,
+      "bbox": [
+        613.72,
+        274.31,
+        366.55,
+        348.19
+      ],
+      "area": 127628.3,
+      "iscrowd": 0,
+      "score": 0.3183,
+      "label": "robot arm"
+    },
+    {
+      "id": 120,
+      "image_id": 38,
+      "category_id": 1,
+      "bbox": [
+        196.73,
+        26.41,
+        784.93,
+        585.49
+      ],
+      "area": 459564.92,
+      "iscrowd": 0,
+      "score": 0.35253,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 121,
+      "image_id": 38,
+      "category_id": 1,
+      "bbox": [
+        197.37,
+        26.93,
+        784.03,
+        584.9
+      ],
+      "area": 458582.55,
+      "iscrowd": 0,
+      "score": 0.34797,
+      "label": "robot arm"
+    },
+    {
+      "id": 122,
+      "image_id": 39,
+      "category_id": 1,
+      "bbox": [
+        282.38,
+        53.21,
+        910.46,
+        1401.8
+      ],
+      "area": 1276282.89,
+      "iscrowd": 0,
+      "score": 0.56414,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 123,
+      "image_id": 39,
+      "category_id": 1,
+      "bbox": [
+        708.45,
+        569.07,
+        484.66,
+        886.25
+      ],
+      "area": 429532.89,
+      "iscrowd": 0,
+      "score": 0.29809,
+      "label": "robot arm"
+    },
+    {
+      "id": 124,
+      "image_id": 39,
+      "category_id": 1,
+      "bbox": [
+        286.0,
+        56.29,
+        834.65,
+        862.84
+      ],
+      "area": 720169.67,
+      "iscrowd": 0,
+      "score": 0.26172,
+      "label": "robot arm"
+    },
+    {
+      "id": 125,
+      "image_id": 39,
+      "category_id": 1,
+      "bbox": [
+        283.12,
+        55.57,
+        600.59,
+        866.73
+      ],
+      "area": 520549.28,
+      "iscrowd": 0,
+      "score": 0.26422,
+      "label": "arm"
+    },
+    {
+      "id": 126,
+      "image_id": 40,
+      "category_id": 1,
+      "bbox": [
+        121.59,
+        147.51,
+        1091.66,
+        476.86
+      ],
+      "area": 520573.21,
+      "iscrowd": 0,
+      "score": 0.55227,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 127,
+      "image_id": 40,
+      "category_id": 1,
+      "bbox": [
+        121.99,
+        148.54,
+        1090.93,
+        475.55
+      ],
+      "area": 518794.2,
+      "iscrowd": 0,
+      "score": 0.37005,
+      "label": "robot arm"
+    },
+    {
+      "id": 128,
+      "image_id": 41,
+      "category_id": 1,
+      "bbox": [
+        124.11,
+        121.47,
+        1082.72,
+        481.49
+      ],
+      "area": 521326.36,
+      "iscrowd": 0,
+      "score": 0.55389,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 129,
+      "image_id": 41,
+      "category_id": 1,
+      "bbox": [
+        124.66,
+        123.1,
+        1081.58,
+        479.31
+      ],
+      "area": 518406.86,
+      "iscrowd": 0,
+      "score": 0.36911,
+      "label": "robot arm"
+    },
+    {
+      "id": 130,
+      "image_id": 41,
+      "category_id": 1,
+      "bbox": [
+        796.96,
+        235.41,
+        227.46,
+        321.23
+      ],
+      "area": 73068.59,
+      "iscrowd": 0,
+      "score": 0.28922,
+      "label": "robot arm"
+    },
+    {
+      "id": 131,
+      "image_id": 42,
+      "category_id": 1,
+      "bbox": [
+        634.92,
+        726.45,
+        120.75,
+        276.97
+      ],
+      "area": 33444.16,
+      "iscrowd": 0,
+      "score": 0.46069,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 132,
+      "image_id": 42,
+      "category_id": 1,
+      "bbox": [
+        717.38,
+        952.74,
+        132.01,
+        127.84
+      ],
+      "area": 16876.05,
+      "iscrowd": 0,
+      "score": 0.3082,
+      "label": "robot arm"
+    },
+    {
+      "id": 133,
+      "image_id": 43,
+      "category_id": 1,
+      "bbox": [
+        181.19,
+        127.04,
+        817.5,
+        529.81
+      ],
+      "area": 433121.33,
+      "iscrowd": 0,
+      "score": 0.60088,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 134,
+      "image_id": 43,
+      "category_id": 1,
+      "bbox": [
+        783.15,
+        402.97,
+        258.9,
+        129.01
+      ],
+      "area": 33400.54,
+      "iscrowd": 0,
+      "score": 0.29485,
+      "label": "robot arm"
+    },
+    {
+      "id": 135,
+      "image_id": 43,
+      "category_id": 1,
+      "bbox": [
+        878.57,
+        3.59,
+        78.17,
+        182.01
+      ],
+      "area": 14228.32,
+      "iscrowd": 0,
+      "score": 0.26476,
+      "label": "robot arm"
+    },
+    {
+      "id": 136,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        393.47,
+        239.93,
+        442.89,
+        381.4
+      ],
+      "area": 168917.62,
+      "iscrowd": 0,
+      "score": 0.36037,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 137,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        340.67,
+        237.56,
+        495.21,
+        714.91
+      ],
+      "area": 354030.29,
+      "iscrowd": 0,
+      "score": 0.33941,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 138,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        356.37,
+        237.23,
+        480.46,
+        477.08
+      ],
+      "area": 229217.28,
+      "iscrowd": 0,
+      "score": 0.26155,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 139,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        499.86,
+        327.69,
+        335.57,
+        290.31
+      ],
+      "area": 97421.0,
+      "iscrowd": 0,
+      "score": 0.26142,
+      "label": "robot arm"
+    },
+    {
+      "id": 140,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        409.16,
+        251.8,
+        203.38,
+        227.37
+      ],
+      "area": 46242.29,
+      "iscrowd": 0,
+      "score": 0.30987,
+      "label": "robot arm"
+    },
+    {
+      "id": 141,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        163.75,
+        2.74,
+        500.59,
+        951.96
+      ],
+      "area": 476537.64,
+      "iscrowd": 0,
+      "score": 0.30538,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 142,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        526.49,
+        3.03,
+        136.33,
+        785.61
+      ],
+      "area": 107103.54,
+      "iscrowd": 0,
+      "score": 0.27735,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 143,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        560.8,
+        1.86,
+        100.65,
+        754.2
+      ],
+      "area": 75910.77,
+      "iscrowd": 0,
+      "score": 0.29336,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 144,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        340.62,
+        250.59,
+        273.78,
+        274.99
+      ],
+      "area": 75285.63,
+      "iscrowd": 0,
+      "score": 0.32116,
+      "label": "robot arm"
+    },
+    {
+      "id": 145,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        84.72,
+        758.63,
+        1156.98,
+        830.08
+      ],
+      "area": 960387.93,
+      "iscrowd": 0,
+      "score": 0.3245,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 146,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        538.35,
+        2.29,
+        438.9,
+        648.35
+      ],
+      "area": 284562.34,
+      "iscrowd": 0,
+      "score": 0.27093,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 147,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        398.73,
+        113.92,
+        583.28,
+        609.51
+      ],
+      "area": 355517.57,
+      "iscrowd": 0,
+      "score": 0.63924,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 148,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        401.39,
+        115.61,
+        545.8,
+        602.2
+      ],
+      "area": 328677.41,
+      "iscrowd": 0,
+      "score": 0.29354,
+      "label": "robot arm"
+    },
+    {
+      "id": 149,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        502.18,
+        116.2,
+        436.83,
+        444.59
+      ],
+      "area": 194207.53,
+      "iscrowd": 0,
+      "score": 0.28394,
+      "label": "robot arm"
+    },
+    {
+      "id": 150,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        2.55,
+        42.53,
+        651.83,
+        606.5
+      ],
+      "area": 395335.58,
+      "iscrowd": 0,
+      "score": 0.41228,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 151,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        189.78,
+        651.54,
+        635.94,
+        341.73
+      ],
+      "area": 217319.76,
+      "iscrowd": 0,
+      "score": 0.29821,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 152,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        945.45,
+        490.34,
+        305.38,
+        237.9
+      ],
+      "area": 72649.45,
+      "iscrowd": 0,
+      "score": 0.26467,
+      "label": "arm"
+    },
+    {
+      "id": 153,
+      "image_id": 49,
+      "category_id": 1,
+      "bbox": [
+        551.27,
+        71.18,
+        419.32,
+        276.44
+      ],
+      "area": 115914.07,
+      "iscrowd": 0,
+      "score": 0.39092,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 154,
+      "image_id": 49,
+      "category_id": 1,
+      "bbox": [
+        623.03,
+        73.31,
+        339.08,
+        268.51
+      ],
+      "area": 91048.67,
+      "iscrowd": 0,
+      "score": 0.36792,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 155,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        558.27,
+        151.99,
+        208.84,
+        275.89
+      ],
+      "area": 57616.95,
+      "iscrowd": 0,
+      "score": 0.43496,
+      "label": "robot arm"
+    },
+    {
+      "id": 156,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        283.41,
+        115.38,
+        483.87,
+        732.57
+      ],
+      "area": 354468.14,
+      "iscrowd": 0,
+      "score": 0.29515,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 157,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        436.12,
+        70.56,
+        158.37,
+        162.62
+      ],
+      "area": 25753.52,
+      "iscrowd": 0,
+      "score": 0.27541,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 158,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        283.94,
+        121.89,
+        207.47,
+        290.45
+      ],
+      "area": 60258.61,
+      "iscrowd": 0,
+      "score": 0.25862,
+      "label": "arm"
+    },
+    {
+      "id": 159,
+      "image_id": 51,
+      "category_id": 1,
+      "bbox": [
+        375.53,
+        276.15,
+        753.16,
+        540.04
+      ],
+      "area": 406738.36,
+      "iscrowd": 0,
+      "score": 0.38608,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 160,
+      "image_id": 51,
+      "category_id": 1,
+      "bbox": [
+        376.88,
+        278.24,
+        407.47,
+        398.4
+      ],
+      "area": 162334.01,
+      "iscrowd": 0,
+      "score": 0.26728,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 161,
+      "image_id": 51,
+      "category_id": 1,
+      "bbox": [
+        376.41,
+        294.36,
+        246.56,
+        377.52
+      ],
+      "area": 93084.05,
+      "iscrowd": 0,
+      "score": 0.27453,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 162,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        41.18,
+        72.48,
+        1198.14,
+        608.39
+      ],
+      "area": 728940.34,
+      "iscrowd": 0,
+      "score": 0.46435,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 163,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        770.12,
+        194.31,
+        86.15,
+        102.06
+      ],
+      "area": 8792.51,
+      "iscrowd": 0,
+      "score": 0.26752,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 164,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        41.17,
+        74.38,
+        1197.14,
+        606.48
+      ],
+      "area": 726036.4,
+      "iscrowd": 0,
+      "score": 0.37431,
+      "label": "robot arm"
+    },
+    {
+      "id": 165,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        770.1,
+        194.01,
+        86.42,
+        102.38
+      ],
+      "area": 8847.68,
+      "iscrowd": 0,
+      "score": 0.27106,
+      "label": "robot arm"
+    },
+    {
+      "id": 166,
+      "image_id": 53,
+      "category_id": 1,
+      "bbox": [
+        43.05,
+        62.86,
+        1191.68,
+        681.46
+      ],
+      "area": 812083.15,
+      "iscrowd": 0,
+      "score": 0.47097,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 167,
+      "image_id": 53,
+      "category_id": 1,
+      "bbox": [
+        43.22,
+        63.81,
+        1190.55,
+        680.17
+      ],
+      "area": 809772.23,
+      "iscrowd": 0,
+      "score": 0.37244,
+      "label": "robot arm"
+    },
+    {
+      "id": 168,
+      "image_id": 54,
+      "category_id": 1,
+      "bbox": [
+        49.15,
+        59.29,
+        1179.71,
+        722.83
+      ],
+      "area": 852730.57,
+      "iscrowd": 0,
+      "score": 0.455,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 169,
+      "image_id": 54,
+      "category_id": 1,
+      "bbox": [
+        48.78,
+        60.52,
+        1179.47,
+        721.5
+      ],
+      "area": 850982.39,
+      "iscrowd": 0,
+      "score": 0.39667,
+      "label": "robot arm"
+    },
+    {
+      "id": 170,
+      "image_id": 55,
+      "category_id": 1,
+      "bbox": [
+        41.12,
+        80.94,
+        1199.15,
+        727.53
+      ],
+      "area": 872413.08,
+      "iscrowd": 0,
+      "score": 0.46307,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 171,
+      "image_id": 55,
+      "category_id": 1,
+      "bbox": [
+        41.5,
+        81.95,
+        1198.73,
+        726.4
+      ],
+      "area": 870763.03,
+      "iscrowd": 0,
+      "score": 0.32996,
+      "label": "robot arm"
+    },
+    {
+      "id": 172,
+      "image_id": 56,
+      "category_id": 1,
+      "bbox": [
+        37.13,
+        69.96,
+        1207.02,
+        652.37
+      ],
+      "area": 787423.2,
+      "iscrowd": 0,
+      "score": 0.44531,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 173,
+      "image_id": 56,
+      "category_id": 1,
+      "bbox": [
+        36.94,
+        70.7,
+        1206.1,
+        651.85
+      ],
+      "area": 786202.98,
+      "iscrowd": 0,
+      "score": 0.41349,
+      "label": "robot arm"
+    },
+    {
+      "id": 174,
+      "image_id": 57,
+      "category_id": 1,
+      "bbox": [
+        23.56,
+        61.35,
+        1230.76,
+        681.05
+      ],
+      "area": 838210.2,
+      "iscrowd": 0,
+      "score": 0.48989,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 175,
+      "image_id": 57,
+      "category_id": 1,
+      "bbox": [
+        24.19,
+        61.94,
+        1230.43,
+        680.24
+      ],
+      "area": 836992.93,
+      "iscrowd": 0,
+      "score": 0.36733,
+      "label": "robot arm"
+    },
+    {
+      "id": 176,
+      "image_id": 58,
+      "category_id": 1,
+      "bbox": [
+        36.06,
+        72.76,
+        1212.83,
+        744.05
+      ],
+      "area": 902402.31,
+      "iscrowd": 0,
+      "score": 0.41271,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 177,
+      "image_id": 58,
+      "category_id": 1,
+      "bbox": [
+        76.44,
+        446.04,
+        473.38,
+        154.81
+      ],
+      "area": 73283.26,
+      "iscrowd": 0,
+      "score": 0.27213,
+      "label": "robot arm"
+    },
+    {
+      "id": 178,
+      "image_id": 58,
+      "category_id": 1,
+      "bbox": [
+        36.77,
+        73.83,
+        1211.21,
+        743.02
+      ],
+      "area": 899950.73,
+      "iscrowd": 0,
+      "score": 0.32323,
+      "label": "robot arm"
+    },
+    {
+      "id": 179,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        33.12,
+        218.86,
+        1199.18,
+        593.95
+      ],
+      "area": 712260.01,
+      "iscrowd": 0,
+      "score": 0.34788,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 180,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        31.54,
+        220.77,
+        643.86,
+        499.22
+      ],
+      "area": 321426.35,
+      "iscrowd": 0,
+      "score": 0.41727,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 181,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        737.89,
+        228.35,
+        495.01,
+        585.91
+      ],
+      "area": 290034.65,
+      "iscrowd": 0,
+      "score": 0.37705,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 182,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        30.21,
+        220.58,
+        644.29,
+        500.2
+      ],
+      "area": 322271.87,
+      "iscrowd": 0,
+      "score": 0.3387,
+      "label": "robot arm"
+    },
+    {
+      "id": 183,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        737.27,
+        229.93,
+        496.09,
+        584.09
+      ],
+      "area": 289763.19,
+      "iscrowd": 0,
+      "score": 0.28546,
+      "label": "robot"
+    },
+    {
+      "id": 184,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        305.28,
+        409.33,
+        670.03,
+        546.59
+      ],
+      "area": 366231.71,
+      "iscrowd": 0,
+      "score": 0.45428,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 185,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        372.16,
+        409.99,
+        450.07,
+        545.68
+      ],
+      "area": 245593.4,
+      "iscrowd": 0,
+      "score": 0.32861,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 186,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        377.08,
+        410.2,
+        446.2,
+        545.43
+      ],
+      "area": 243368.52,
+      "iscrowd": 0,
+      "score": 0.28898,
+      "label": "robot arm"
+    },
+    {
+      "id": 187,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        308.83,
+        409.64,
+        666.19,
+        545.94
+      ],
+      "area": 363700.78,
+      "iscrowd": 0,
+      "score": 0.27651,
+      "label": "robot arm"
+    },
+    {
+      "id": 188,
+      "image_id": 61,
+      "category_id": 1,
+      "bbox": [
+        3.49,
+        166.77,
+        788.47,
+        703.49
+      ],
+      "area": 554686.54,
+      "iscrowd": 0,
+      "score": 0.28626,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 189,
+      "image_id": 61,
+      "category_id": 1,
+      "bbox": [
+        942.69,
+        152.35,
+        296.64,
+        501.98
+      ],
+      "area": 148905.5,
+      "iscrowd": 0,
+      "score": 0.41947,
+      "label": "robot arm"
+    },
+    {
+      "id": 190,
+      "image_id": 61,
+      "category_id": 1,
+      "bbox": [
+        2.39,
+        165.12,
+        794.1,
+        787.1
+      ],
+      "area": 625035.23,
+      "iscrowd": 0,
+      "score": 0.27355,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 191,
+      "image_id": 62,
+      "category_id": 1,
+      "bbox": [
+        331.69,
+        940.1,
+        176.39,
+        90.24
+      ],
+      "area": 15917.88,
+      "iscrowd": 0,
+      "score": 0.29051,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 192,
+      "image_id": 63,
+      "category_id": 1,
+      "bbox": [
+        71.48,
+        193.04,
+        829.44,
+        672.56
+      ],
+      "area": 557847.68,
+      "iscrowd": 0,
+      "score": 0.45797,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 193,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        233.75,
+        627.64,
+        131.45,
+        285.77
+      ],
+      "area": 37563.02,
+      "iscrowd": 0,
+      "score": 0.33493,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 194,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        1.92,
+        201.02,
+        179.86,
+        108.57
+      ],
+      "area": 19527.57,
+      "iscrowd": 0,
+      "score": 0.31338,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 195,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        976.41,
+        1.88,
+        92.31,
+        738.78
+      ],
+      "area": 68200.2,
+      "iscrowd": 0,
+      "score": 0.26596,
+      "label": "arm"
+    },
+    {
+      "id": 196,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        335.34,
+        113.3,
+        584.57,
+        837.5
+      ],
+      "area": 489582.21,
+      "iscrowd": 0,
+      "score": 0.37048,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 197,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        962.21,
+        576.87,
+        167.87,
+        266.63
+      ],
+      "area": 44758.1,
+      "iscrowd": 0,
+      "score": 0.2682,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 198,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        336.39,
+        114.65,
+        581.75,
+        669.4
+      ],
+      "area": 389426.38,
+      "iscrowd": 0,
+      "score": 0.34326,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 199,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        962.05,
+        577.84,
+        152.19,
+        137.56
+      ],
+      "area": 20935.88,
+      "iscrowd": 0,
+      "score": 0.25157,
+      "label": "robot"
+    },
+    {
+      "id": 200,
+      "image_id": 66,
+      "category_id": 1,
+      "bbox": [
+        3.47,
+        125.99,
+        682.35,
+        714.06
+      ],
+      "area": 487243.04,
+      "iscrowd": 0,
+      "score": 0.37237,
+      "label": "robot arm"
+    },
+    {
+      "id": 201,
+      "image_id": 66,
+      "category_id": 1,
+      "bbox": [
+        3.72,
+        124.69,
+        683.27,
+        715.21
+      ],
+      "area": 488679.0,
+      "iscrowd": 0,
+      "score": 0.60015,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 202,
+      "image_id": 67,
+      "category_id": 1,
+      "bbox": [
+        42.86,
+        422.61,
+        561.4,
+        330.79
+      ],
+      "area": 185708.82,
+      "iscrowd": 0,
+      "score": 0.3468,
+      "label": "robot arm"
+    },
+    {
+      "id": 203,
+      "image_id": 67,
+      "category_id": 1,
+      "bbox": [
+        202.95,
+        423.55,
+        399.54,
+        326.32
+      ],
+      "area": 130376.91,
+      "iscrowd": 0,
+      "score": 0.30615,
+      "label": "robot arm"
+    },
+    {
+      "id": 204,
+      "image_id": 67,
+      "category_id": 1,
+      "bbox": [
+        31.15,
+        422.24,
+        572.62,
+        331.99
+      ],
+      "area": 190103.32,
+      "iscrowd": 0,
+      "score": 0.43734,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 205,
+      "image_id": 68,
+      "category_id": 1,
+      "bbox": [
+        103.0,
+        239.38,
+        900.38,
+        471.93
+      ],
+      "area": 424913.44,
+      "iscrowd": 0,
+      "score": 0.54408,
+      "label": "robot arm"
+    },
+    {
+      "id": 206,
+      "image_id": 68,
+      "category_id": 1,
+      "bbox": [
+        102.14,
+        238.57,
+        901.7,
+        475.04
+      ],
+      "area": 428338.86,
+      "iscrowd": 0,
+      "score": 0.49752,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 207,
+      "image_id": 69,
+      "category_id": 1,
+      "bbox": [
+        303.94,
+        165.07,
+        404.27,
+        604.85
+      ],
+      "area": 244525.13,
+      "iscrowd": 0,
+      "score": 0.60085,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 208,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        539.34,
+        127.91,
+        424.65,
+        654.0
+      ],
+      "area": 277719.85,
+      "iscrowd": 0,
+      "score": 0.36076,
+      "label": "robot arm"
+    },
+    {
+      "id": 209,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        567.94,
+        526.14,
+        210.7,
+        258.57
+      ],
+      "area": 54479.08,
+      "iscrowd": 0,
+      "score": 0.29369,
+      "label": "robot arm"
+    },
+    {
+      "id": 210,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        539.35,
+        127.92,
+        424.56,
+        654.75
+      ],
+      "area": 277978.47,
+      "iscrowd": 0,
+      "score": 0.51947,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 211,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        556.72,
+        596.94,
+        358.73,
+        186.66
+      ],
+      "area": 66961.88,
+      "iscrowd": 0,
+      "score": 0.3576,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 212,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        556.98,
+        596.63,
+        358.86,
+        187.47
+      ],
+      "area": 67275.0,
+      "iscrowd": 0,
+      "score": 0.38884,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 213,
+      "image_id": 72,
+      "category_id": 1,
+      "bbox": [
+        745.04,
+        638.77,
+        92.12,
+        22.83
+      ],
+      "area": 2103.36,
+      "iscrowd": 0,
+      "score": 0.27425,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 214,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        90.16,
+        259.68,
+        491.36,
+        263.43
+      ],
+      "area": 129439.1,
+      "iscrowd": 0,
+      "score": 0.35452,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 215,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        1077.87,
+        255.44,
+        199.23,
+        360.55
+      ],
+      "area": 71830.45,
+      "iscrowd": 0,
+      "score": 0.29427,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 216,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        927.14,
+        511.21,
+        175.67,
+        202.01
+      ],
+      "area": 35486.49,
+      "iscrowd": 0,
+      "score": 0.2986,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 217,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        606.7,
+        315.7,
+        600.06,
+        275.35
+      ],
+      "area": 165224.4,
+      "iscrowd": 0,
+      "score": 0.29637,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 218,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        414.29,
+        318.75,
+        167.75,
+        77.93
+      ],
+      "area": 13072.4,
+      "iscrowd": 0,
+      "score": 0.36118,
+      "label": "robot arm"
+    },
+    {
+      "id": 219,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        1078.36,
+        143.49,
+        199.34,
+        477.5
+      ],
+      "area": 95185.11,
+      "iscrowd": 0,
+      "score": 0.3119,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 220,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        67.88,
+        55.05,
+        1193.19,
+        1283.44
+      ],
+      "area": 1531388.62,
+      "iscrowd": 0,
+      "score": 0.42388,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 221,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        68.84,
+        56.14,
+        1192.07,
+        1282.53
+      ],
+      "area": 1528860.2,
+      "iscrowd": 0,
+      "score": 0.36739,
+      "label": "robot arm"
+    },
+    {
+      "id": 222,
+      "image_id": 75,
+      "category_id": 1,
+      "bbox": [
+        41.37,
+        36.06,
+        1220.22,
+        923.49
+      ],
+      "area": 1126864.36,
+      "iscrowd": 0,
+      "score": 0.53832,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 223,
+      "image_id": 75,
+      "category_id": 1,
+      "bbox": [
+        1070.16,
+        256.47,
+        195.4,
+        648.47
+      ],
+      "area": 126707.71,
+      "iscrowd": 0,
+      "score": 0.4688,
+      "label": "robot arm"
+    },
+    {
+      "id": 224,
+      "image_id": 76,
+      "category_id": 1,
+      "bbox": [
+        31.74,
+        15.49,
+        1236.48,
+        1149.34
+      ],
+      "area": 1421129.76,
+      "iscrowd": 0,
+      "score": 0.51051,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 225,
+      "image_id": 76,
+      "category_id": 1,
+      "bbox": [
+        34.1,
+        15.59,
+        1230.87,
+        1148.39
+      ],
+      "area": 1413515.71,
+      "iscrowd": 0,
+      "score": 0.42918,
+      "label": "robot arm"
+    },
+    {
+      "id": 226,
+      "image_id": 77,
+      "category_id": 1,
+      "bbox": [
+        51.82,
+        27.58,
+        1203.21,
+        749.97
+      ],
+      "area": 902376.11,
+      "iscrowd": 0,
+      "score": 0.54654,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 227,
+      "image_id": 77,
+      "category_id": 1,
+      "bbox": [
+        51.3,
+        28.13,
+        1203.15,
+        748.72
+      ],
+      "area": 900821.96,
+      "iscrowd": 0,
+      "score": 0.37694,
+      "label": "robot arm"
+    },
+    {
+      "id": 228,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        414.25,
+        140.74,
+        642.91,
+        627.75
+      ],
+      "area": 403589.25,
+      "iscrowd": 0,
+      "score": 0.33918,
+      "label": "robot arm"
+    },
+    {
+      "id": 229,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        413.8,
+        141.07,
+        643.42,
+        627.56
+      ],
+      "area": 403782.32,
+      "iscrowd": 0,
+      "score": 0.38454,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 230,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        909.35,
+        54.66,
+        368.28,
+        300.54
+      ],
+      "area": 110681.08,
+      "iscrowd": 0,
+      "score": 0.34764,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 231,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        407.76,
+        54.39,
+        866.49,
+        713.81
+      ],
+      "area": 618506.74,
+      "iscrowd": 0,
+      "score": 0.29004,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 232,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        397.0,
+        155.77,
+        651.25,
+        578.19
+      ],
+      "area": 376543.45,
+      "iscrowd": 0,
+      "score": 0.4574,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 233,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        916.26,
+        116.44,
+        361.18,
+        255.78
+      ],
+      "area": 92384.89,
+      "iscrowd": 0,
+      "score": 0.31559,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 234,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        397.64,
+        156.41,
+        650.24,
+        577.95
+      ],
+      "area": 375805.28,
+      "iscrowd": 0,
+      "score": 0.41568,
+      "label": "robot arm"
+    },
+    {
+      "id": 235,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        933.16,
+        313.58,
+        114.53,
+        285.69
+      ],
+      "area": 32720.74,
+      "iscrowd": 0,
+      "score": 0.26955,
+      "label": "robot arm"
+    },
+    {
+      "id": 236,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        933.22,
+        257.21,
+        114.65,
+        342.69
+      ],
+      "area": 39288.71,
+      "iscrowd": 0,
+      "score": 0.28898,
+      "label": "robot arm"
+    },
+    {
+      "id": 237,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        10.14,
+        4.31,
+        1262.67,
+        731.7
+      ],
+      "area": 923899.0,
+      "iscrowd": 0,
+      "score": 0.65849,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 238,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        26.31,
+        395.22,
+        460.08,
+        265.01
+      ],
+      "area": 121925.55,
+      "iscrowd": 0,
+      "score": 0.2979,
+      "label": "robot arm"
+    },
+    {
+      "id": 239,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        32.14,
+        294.35,
+        1226.17,
+        436.56
+      ],
+      "area": 535299.69,
+      "iscrowd": 0,
+      "score": 0.25732,
+      "label": "robot"
+    },
+    {
+      "id": 240,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        4.76,
+        72.69,
+        1269.83,
+        267.87
+      ],
+      "area": 340148.64,
+      "iscrowd": 0,
+      "score": 0.26013,
+      "label": "robot arm"
+    },
+    {
+      "id": 241,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        105.1,
+        71.54,
+        1122.08,
+        640.99
+      ],
+      "area": 719236.68,
+      "iscrowd": 0,
+      "score": 0.69053,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 242,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        103.88,
+        174.54,
+        487.46,
+        532.57
+      ],
+      "area": 259609.27,
+      "iscrowd": 0,
+      "score": 0.39054,
+      "label": "robot arm"
+    },
+    {
+      "id": 243,
+      "image_id": 82,
+      "category_id": 1,
+      "bbox": [
+        486.57,
+        153.85,
+        296.11,
+        287.96
+      ],
+      "area": 85267.73,
+      "iscrowd": 0,
+      "score": 0.62369,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 244,
+      "image_id": 82,
+      "category_id": 1,
+      "bbox": [
+        487.46,
+        154.52,
+        294.61,
+        285.66
+      ],
+      "area": 84156.95,
+      "iscrowd": 0,
+      "score": 0.32591,
+      "label": "robot arm"
+    },
+    {
+      "id": 245,
+      "image_id": 83,
+      "category_id": 1,
+      "bbox": [
+        170.8,
+        111.4,
+        487.24,
+        1154.16
+      ],
+      "area": 562353.58,
+      "iscrowd": 0,
+      "score": 0.6463,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 246,
+      "image_id": 83,
+      "category_id": 1,
+      "bbox": [
+        180.68,
+        116.26,
+        477.07,
+        451.19
+      ],
+      "area": 215250.46,
+      "iscrowd": 0,
+      "score": 0.2909,
+      "label": "robot arm"
+    },
+    {
+      "id": 247,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        20.99,
+        73.44,
+        1236.94,
+        480.94
+      ],
+      "area": 594891.69,
+      "iscrowd": 0,
+      "score": 0.47694,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 248,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        1097.57,
+        66.13,
+        178.86,
+        366.83
+      ],
+      "area": 65610.71,
+      "iscrowd": 0,
+      "score": 0.25205,
+      "label": "robotic"
+    },
+    {
+      "id": 249,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        22.82,
+        73.94,
+        1234.57,
+        480.28
+      ],
+      "area": 592942.58,
+      "iscrowd": 0,
+      "score": 0.27855,
+      "label": "arm"
+    },
+    {
+      "id": 250,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        582.61,
+        183.84,
+        677.72,
+        290.62
+      ],
+      "area": 196959.78,
+      "iscrowd": 0,
+      "score": 0.25521,
+      "label": "arm"
+    },
+    {
+      "id": 251,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        213.24,
+        523.03,
+        681.01,
+        1217.76
+      ],
+      "area": 829304.75,
+      "iscrowd": 0,
+      "score": 0.28668,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 252,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        196.16,
+        990.76,
+        196.8,
+        372.49
+      ],
+      "area": 73304.16,
+      "iscrowd": 0,
+      "score": 0.30991,
+      "label": "robot arm"
+    },
+    {
+      "id": 253,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        205.41,
+        185.85,
+        693.82,
+        1555.83
+      ],
+      "area": 1079460.18,
+      "iscrowd": 0,
+      "score": 0.32623,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 254,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        194.51,
+        912.93,
+        212.95,
+        451.67
+      ],
+      "area": 96182.24,
+      "iscrowd": 0,
+      "score": 0.27884,
+      "label": "robot arm"
+    },
+    {
+      "id": 255,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        505.9,
+        533.83,
+        55.43,
+        51.81
+      ],
+      "area": 2871.54,
+      "iscrowd": 0,
+      "score": 0.45,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 256,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        963.02,
+        622.89,
+        43.38,
+        40.78
+      ],
+      "area": 1769.0,
+      "iscrowd": 0,
+      "score": 0.36984,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 257,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        505.91,
+        533.82,
+        55.56,
+        51.87
+      ],
+      "area": 2882.0,
+      "iscrowd": 0,
+      "score": 0.41982,
+      "label": "robot arm"
+    },
+    {
+      "id": 258,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        667.82,
+        524.09,
+        36.66,
+        49.23
+      ],
+      "area": 1805.02,
+      "iscrowd": 0,
+      "score": 0.30077,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 259,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        667.86,
+        524.06,
+        36.8,
+        49.2
+      ],
+      "area": 1810.58,
+      "iscrowd": 0,
+      "score": 0.25952,
+      "label": "robot arm"
+    },
+    {
+      "id": 260,
+      "image_id": 87,
+      "category_id": 1,
+      "bbox": [
+        47.4,
+        131.8,
+        1189.64,
+        635.33
+      ],
+      "area": 755812.21,
+      "iscrowd": 0,
+      "score": 0.46182,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 261,
+      "image_id": 87,
+      "category_id": 1,
+      "bbox": [
+        47.3,
+        131.83,
+        1188.62,
+        634.88
+      ],
+      "area": 754634.76,
+      "iscrowd": 0,
+      "score": 0.40046,
+      "label": "robot arm"
+    },
+    {
+      "id": 262,
+      "image_id": 88,
+      "category_id": 1,
+      "bbox": [
+        33.75,
+        111.49,
+        1213.59,
+        683.52
+      ],
+      "area": 829512.68,
+      "iscrowd": 0,
+      "score": 0.49162,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 263,
+      "image_id": 88,
+      "category_id": 1,
+      "bbox": [
+        34.88,
+        113.64,
+        1212.23,
+        681.62
+      ],
+      "area": 826277.83,
+      "iscrowd": 0,
+      "score": 0.364,
+      "label": "robot arm"
+    },
+    {
+      "id": 264,
+      "image_id": 89,
+      "category_id": 1,
+      "bbox": [
+        4.85,
+        171.08,
+        96.43,
+        101.66
+      ],
+      "area": 9803.05,
+      "iscrowd": 0,
+      "score": 0.38306,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 265,
+      "image_id": 89,
+      "category_id": 1,
+      "bbox": [
+        26.86,
+        58.2,
+        1225.76,
+        642.45
+      ],
+      "area": 787489.75,
+      "iscrowd": 0,
+      "score": 0.3839,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 266,
+      "image_id": 89,
+      "category_id": 1,
+      "bbox": [
+        5.31,
+        171.09,
+        95.93,
+        101.68
+      ],
+      "area": 9754.45,
+      "iscrowd": 0,
+      "score": 0.38565,
+      "label": "robot arm"
+    },
+    {
+      "id": 267,
+      "image_id": 89,
+      "category_id": 1,
+      "bbox": [
+        26.24,
+        57.91,
+        1226.81,
+        642.36
+      ],
+      "area": 788049.85,
+      "iscrowd": 0,
+      "score": 0.30713,
+      "label": "robot arm"
+    },
+    {
+      "id": 268,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        91.01,
+        168.07,
+        354.92,
+        470.81
+      ],
+      "area": 167097.48,
+      "iscrowd": 0,
+      "score": 0.53809,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 269,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        194.47,
+        169.11,
+        252.22,
+        214.01
+      ],
+      "area": 53978.26,
+      "iscrowd": 0,
+      "score": 0.39799,
+      "label": "robot arm"
+    },
+    {
+      "id": 270,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        91.25,
+        168.31,
+        354.82,
+        469.39
+      ],
+      "area": 166550.54,
+      "iscrowd": 0,
+      "score": 0.25814,
+      "label": "arm"
+    },
+    {
+      "id": 271,
+      "image_id": 91,
+      "category_id": 1,
+      "bbox": [
+        252.96,
+        445.29,
+        658.49,
+        1025.14
+      ],
+      "area": 675041.82,
+      "iscrowd": 0,
+      "score": 0.64177,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 272,
+      "image_id": 91,
+      "category_id": 1,
+      "bbox": [
+        337.87,
+        446.15,
+        573.75,
+        482.54
+      ],
+      "area": 276857.57,
+      "iscrowd": 0,
+      "score": 0.348,
+      "label": "robot arm"
+    },
+    {
+      "id": 273,
+      "image_id": 92,
+      "category_id": 1,
+      "bbox": [
+        133.27,
+        2.79,
+        1019.66,
+        809.55
+      ],
+      "area": 825468.46,
+      "iscrowd": 0,
+      "score": 0.51668,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 274,
+      "image_id": 92,
+      "category_id": 1,
+      "bbox": [
+        569.03,
+        200.84,
+        580.81,
+        605.73
+      ],
+      "area": 351810.01,
+      "iscrowd": 0,
+      "score": 0.28548,
+      "label": "robot arm"
+    },
+    {
+      "id": 275,
+      "image_id": 93,
+      "category_id": 1,
+      "bbox": [
+        6.41,
+        142.84,
+        1220.31,
+        1769.03
+      ],
+      "area": 2158770.51,
+      "iscrowd": 0,
+      "score": 0.49372,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 276,
+      "image_id": 93,
+      "category_id": 1,
+      "bbox": [
+        5.8,
+        145.95,
+        1218.35,
+        1764.86
+      ],
+      "area": 2150221.23,
+      "iscrowd": 0,
+      "score": 0.41045,
+      "label": "robot arm"
+    },
+    {
+      "id": 277,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        10.62,
+        46.42,
+        1173.3,
+        1370.27
+      ],
+      "area": 1607739.63,
+      "iscrowd": 0,
+      "score": 0.49015,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 278,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        612.24,
+        1058.88,
+        563.72,
+        343.76
+      ],
+      "area": 193788.55,
+      "iscrowd": 0,
+      "score": 0.3503,
+      "label": "robot arm"
+    },
+    {
+      "id": 279,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        19.05,
+        51.18,
+        1161.48,
+        1360.77
+      ],
+      "area": 1580509.55,
+      "iscrowd": 0,
+      "score": 0.38153,
+      "label": "robot arm"
+    },
+    {
+      "id": 280,
+      "image_id": 95,
+      "category_id": 1,
+      "bbox": [
+        427.49,
+        5.49,
+        476.34,
+        809.07
+      ],
+      "area": 385398.74,
+      "iscrowd": 0,
+      "score": 0.40588,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 281,
+      "image_id": 95,
+      "category_id": 1,
+      "bbox": [
+        422.11,
+        4.44,
+        696.35,
+        811.16
+      ],
+      "area": 564851.25,
+      "iscrowd": 0,
+      "score": 0.29526,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 282,
+      "image_id": 95,
+      "category_id": 1,
+      "bbox": [
+        426.73,
+        7.25,
+        455.84,
+        806.89
+      ],
+      "area": 367814.78,
+      "iscrowd": 0,
+      "score": 0.32877,
+      "label": "robot arm"
+    },
+    {
+      "id": 283,
+      "image_id": 96,
+      "category_id": 1,
+      "bbox": [
+        89.12,
+        309.26,
+        1108.09,
+        563.96
+      ],
+      "area": 624922.4,
+      "iscrowd": 0,
+      "score": 0.4039,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 284,
+      "image_id": 96,
+      "category_id": 1,
+      "bbox": [
+        91.31,
+        309.83,
+        1104.24,
+        563.41
+      ],
+      "area": 622137.92,
+      "iscrowd": 0,
+      "score": 0.46377,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 285,
+      "image_id": 96,
+      "category_id": 1,
+      "bbox": [
+        87.85,
+        405.59,
+        274.05,
+        434.36
+      ],
+      "area": 119035.36,
+      "iscrowd": 0,
+      "score": 0.41575,
+      "label": "robot arm"
+    },
+    {
+      "id": 286,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        325.94,
+        3.4,
+        947.71,
+        1015.01
+      ],
+      "area": 961937.35,
+      "iscrowd": 0,
+      "score": 0.41156,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 287,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        330.45,
+        4.15,
+        943.28,
+        1014.39
+      ],
+      "area": 956854.67,
+      "iscrowd": 0,
+      "score": 0.36887,
+      "label": "robot arm"
+    },
+    {
+      "id": 288,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        387.86,
+        14.47,
+        812.63,
+        943.67
+      ],
+      "area": 766855.13,
+      "iscrowd": 0,
+      "score": 0.26363,
+      "label": "robot arm"
+    },
+    {
+      "id": 289,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        192.05,
+        2.81,
+        1080.04,
+        1016.66
+      ],
+      "area": 1098034.18,
+      "iscrowd": 0,
+      "score": 0.26186,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 290,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        730.61,
+        146.88,
+        542.27,
+        212.43
+      ],
+      "area": 115194.54,
+      "iscrowd": 0,
+      "score": 0.48168,
+      "label": "robot arm"
+    },
+    {
+      "id": 291,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        5.69,
+        3.58,
+        1260.43,
+        795.69
+      ],
+      "area": 1002914.2,
+      "iscrowd": 0,
+      "score": 0.4355,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 292,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        4.78,
+        4.42,
+        778.79,
+        790.77
+      ],
+      "area": 615839.08,
+      "iscrowd": 0,
+      "score": 0.34161,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 293,
+      "image_id": 99,
+      "category_id": 1,
+      "bbox": [
+        421.69,
+        1.24,
+        853.15,
+        699.51
+      ],
+      "area": 596781.76,
+      "iscrowd": 0,
+      "score": 0.34489,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 294,
+      "image_id": 99,
+      "category_id": 1,
+      "bbox": [
+        422.95,
+        2.38,
+        852.12,
+        699.76
+      ],
+      "area": 596278.43,
+      "iscrowd": 0,
+      "score": 0.36148,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 295,
+      "image_id": 99,
+      "category_id": 1,
+      "bbox": [
+        1082.57,
+        1.25,
+        194.96,
+        404.39
+      ],
+      "area": 78840.52,
+      "iscrowd": 0,
+      "score": 0.26971,
+      "label": "robot arm"
+    },
+    {
+      "id": 296,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        4.82,
+        1.99,
+        926.92,
+        709.43
+      ],
+      "area": 657591.7,
+      "iscrowd": 0,
+      "score": 0.41898,
+      "label": "robot arm"
+    },
+    {
+      "id": 297,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        4.6,
+        2.48,
+        928.94,
+        711.39
+      ],
+      "area": 660842.56,
+      "iscrowd": 0,
+      "score": 0.50724,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 298,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        5.97,
+        3.97,
+        1262.81,
+        834.2
+      ],
+      "area": 1053444.19,
+      "iscrowd": 0,
+      "score": 0.25327,
+      "label": "robotic arm"
+    },
+    {
+      "id": 299,
+      "image_id": 101,
+      "category_id": 1,
+      "bbox": [
+        458.08,
+        1.37,
+        803.99,
+        661.14
+      ],
+      "area": 531551.15,
+      "iscrowd": 0,
+      "score": 0.31363,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 300,
+      "image_id": 101,
+      "category_id": 1,
+      "bbox": [
+        459.07,
+        2.39,
+        803.15,
+        660.51
+      ],
+      "area": 530492.61,
+      "iscrowd": 0,
+      "score": 0.32658,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 301,
+      "image_id": 101,
+      "category_id": 1,
+      "bbox": [
+        981.8,
+        1.46,
+        282.56,
+        405.39
+      ],
+      "area": 114549.13,
+      "iscrowd": 0,
+      "score": 0.25386,
+      "label": "robot"
+    },
+    {
+      "id": 302,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        30.05,
+        59.87,
+        1242.04,
+        1829.78
+      ],
+      "area": 2272672.73,
+      "iscrowd": 0,
+      "score": 0.50344,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 303,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        417.39,
+        919.03,
+        362.18,
+        969.51
+      ],
+      "area": 351137.19,
+      "iscrowd": 0,
+      "score": 0.33639,
+      "label": "robot arm"
+    },
+    {
+      "id": 304,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        30.08,
+        61.55,
+        1242.93,
+        1827.71
+      ],
+      "area": 2271712.82,
+      "iscrowd": 0,
+      "score": 0.39013,
+      "label": "robot arm"
+    },
+    {
+      "id": 305,
+      "image_id": 103,
+      "category_id": 1,
+      "bbox": [
+        3.76,
+        28.44,
+        808.87,
+        820.94
+      ],
+      "area": 664029.3,
+      "iscrowd": 0,
+      "score": 0.26358,
+      "label": "arm"
+    },
+    {
+      "id": 306,
+      "image_id": 103,
+      "category_id": 1,
+      "bbox": [
+        3.71,
+        28.72,
+        809.49,
+        820.25
+      ],
+      "area": 663982.17,
+      "iscrowd": 0,
+      "score": 0.53916,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 307,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        453.76,
+        86.68,
+        509.82,
+        688.37
+      ],
+      "area": 350945.28,
+      "iscrowd": 0,
+      "score": 0.37747,
+      "label": "robot arm"
+    },
+    {
+      "id": 308,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        516.09,
+        534.23,
+        319.49,
+        237.56
+      ],
+      "area": 75899.13,
+      "iscrowd": 0,
+      "score": 0.33039,
+      "label": "robot arm"
+    },
+    {
+      "id": 309,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        150.88,
+        408.04,
+        271.5,
+        87.38
+      ],
+      "area": 23722.96,
+      "iscrowd": 0,
+      "score": 0.27075,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 310,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        453.98,
+        86.94,
+        510.02,
+        689.93
+      ],
+      "area": 351882.2,
+      "iscrowd": 0,
+      "score": 0.34977,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 311,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        166.79,
+        96.78,
+        816.95,
+        789.7
+      ],
+      "area": 645144.34,
+      "iscrowd": 0,
+      "score": 0.45315,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 312,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        416.98,
+        371.56,
+        560.7,
+        514.8
+      ],
+      "area": 288648.38,
+      "iscrowd": 0,
+      "score": 0.30647,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 313,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        170.06,
+        96.69,
+        679.89,
+        575.43
+      ],
+      "area": 391230.56,
+      "iscrowd": 0,
+      "score": 0.30277,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 314,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        169.79,
+        97.41,
+        679.77,
+        574.43
+      ],
+      "area": 390483.13,
+      "iscrowd": 0,
+      "score": 0.35233,
+      "label": "robot arm"
+    },
+    {
+      "id": 315,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        416.7,
+        372.52,
+        561.15,
+        513.16
+      ],
+      "area": 287956.37,
+      "iscrowd": 0,
+      "score": 0.31571,
+      "label": "robot arm"
+    },
+    {
+      "id": 316,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        167.9,
+        97.14,
+        813.74,
+        788.33
+      ],
+      "area": 641494.8,
+      "iscrowd": 0,
+      "score": 0.26439,
+      "label": "robot arm"
+    },
+    {
+      "id": 317,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        369.34,
+        98.17,
+        476.06,
+        571.96
+      ],
+      "area": 272286.55,
+      "iscrowd": 0,
+      "score": 0.30389,
+      "label": "robot arm"
+    },
+    {
+      "id": 318,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        367.91,
+        97.47,
+        477.83,
+        572.97
+      ],
+      "area": 273782.53,
+      "iscrowd": 0,
+      "score": 0.26097,
+      "label": "arm"
+    },
+    {
+      "id": 319,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        167.05,
+        207.07,
+        414.23,
+        324.71
+      ],
+      "area": 134502.07,
+      "iscrowd": 0,
+      "score": 0.34895,
+      "label": "robot arm"
+    },
+    {
+      "id": 320,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        3.07,
+        443.29,
+        1272.59,
+        513.18
+      ],
+      "area": 653067.33,
+      "iscrowd": 0,
+      "score": 0.36329,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 321,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        49.55,
+        3.18,
+        1224.69,
+        790.25
+      ],
+      "area": 967806.82,
+      "iscrowd": 0,
+      "score": 0.36277,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 322,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        13.23,
+        7.41,
+        1260.43,
+        939.48
+      ],
+      "area": 1184155.04,
+      "iscrowd": 0,
+      "score": 0.29635,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 323,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        46.77,
+        4.65,
+        1228.14,
+        786.99
+      ],
+      "area": 966533.29,
+      "iscrowd": 0,
+      "score": 0.34241,
+      "label": "robot arm"
+    },
+    {
+      "id": 324,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        50.75,
+        141.85,
+        893.02,
+        563.72
+      ],
+      "area": 503413.5,
+      "iscrowd": 0,
+      "score": 0.26619,
+      "label": "robot arm"
+    },
+    {
+      "id": 325,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        189.6,
+        427.08,
+        943.44,
+        1222.58
+      ],
+      "area": 1153428.48,
+      "iscrowd": 0,
+      "score": 0.39943,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 326,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        200.15,
+        136.06,
+        485.46,
+        487.45
+      ],
+      "area": 236640.74,
+      "iscrowd": 0,
+      "score": 0.37282,
+      "label": "robot arm"
+    },
+    {
+      "id": 327,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        133.11,
+        130.07,
+        999.6,
+        1531.65
+      ],
+      "area": 1531043.39,
+      "iscrowd": 0,
+      "score": 0.26747,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 328,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        187.81,
+        432.65,
+        945.13,
+        1216.33
+      ],
+      "area": 1149587.07,
+      "iscrowd": 0,
+      "score": 0.28088,
+      "label": "robot arm"
+    },
+    {
+      "id": 329,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        647.57,
+        393.51,
+        483.21,
+        626.12
+      ],
+      "area": 302551.86,
+      "iscrowd": 0,
+      "score": 0.41499,
+      "label": "robot arm"
+    },
+    {
+      "id": 330,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        2.42,
+        688.2,
+        723.96,
+        218.0
+      ],
+      "area": 157825.07,
+      "iscrowd": 0,
+      "score": 0.3485,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 331,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        4.71,
+        390.78,
+        1130.24,
+        627.22
+      ],
+      "area": 708905.28,
+      "iscrowd": 0,
+      "score": 0.32627,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 332,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        646.9,
+        393.04,
+        484.6,
+        626.26
+      ],
+      "area": 303483.75,
+      "iscrowd": 0,
+      "score": 0.35893,
+      "label": "industrial robotic arm arm"
+    },
+    {
+      "id": 333,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        5.83,
+        511.25,
+        1268.33,
+        1371.9
+      ],
+      "area": 1740026.64,
+      "iscrowd": 0,
+      "score": 0.45214,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 334,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        23.96,
+        513.22,
+        1247.23,
+        949.1
+      ],
+      "area": 1183748.7,
+      "iscrowd": 0,
+      "score": 0.30609,
+      "label": "robot arm"
+    },
+    {
+      "id": 335,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        6.04,
+        514.51,
+        1268.67,
+        1367.5
+      ],
+      "area": 1734902.8,
+      "iscrowd": 0,
+      "score": 0.3401,
+      "label": "robot arm"
+    },
+    {
+      "id": 336,
+      "image_id": 110,
+      "category_id": 1,
+      "bbox": [
+        171.35,
+        18.46,
+        591.13,
+        1572.66
+      ],
+      "area": 929654.77,
+      "iscrowd": 0,
+      "score": 0.51578,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 337,
+      "image_id": 110,
+      "category_id": 1,
+      "bbox": [
+        173.16,
+        19.72,
+        585.44,
+        1569.57
+      ],
+      "area": 918883.98,
+      "iscrowd": 0,
+      "score": 0.46101,
+      "label": "robot arm"
+    },
+    {
+      "id": 338,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        55.74,
+        115.24,
+        1194.04,
+        535.44
+      ],
+      "area": 639332.92,
+      "iscrowd": 0,
+      "score": 0.44074,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 339,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        7.62,
+        489.04,
+        1267.0,
+        441.12
+      ],
+      "area": 558903.33,
+      "iscrowd": 0,
+      "score": 0.38225,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 340,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        56.67,
+        115.41,
+        1193.22,
+        535.54
+      ],
+      "area": 639022.54,
+      "iscrowd": 0,
+      "score": 0.3498,
+      "label": "robot arm"
+    },
+    {
+      "id": 341,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        808.8,
+        142.96,
+        443.26,
+        302.33
+      ],
+      "area": 134011.09,
+      "iscrowd": 0,
+      "score": 0.33547,
+      "label": "robot arm"
+    },
+    {
+      "id": 342,
+      "image_id": 112,
+      "category_id": 1,
+      "bbox": [
+        27.74,
+        42.68,
+        1236.28,
+        527.04
+      ],
+      "area": 651566.09,
+      "iscrowd": 0,
+      "score": 0.62481,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 343,
+      "image_id": 113,
+      "category_id": 1,
+      "bbox": [
+        5.62,
+        32.61,
+        1267.21,
+        874.27
+      ],
+      "area": 1107888.15,
+      "iscrowd": 0,
+      "score": 0.42758,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 344,
+      "image_id": 113,
+      "category_id": 1,
+      "bbox": [
+        920.03,
+        61.29,
+        356.06,
+        695.13
+      ],
+      "area": 247506.69,
+      "iscrowd": 0,
+      "score": 0.27832,
+      "label": "robot arm"
+    },
+    {
+      "id": 345,
+      "image_id": 114,
+      "category_id": 1,
+      "bbox": [
+        80.42,
+        28.01,
+        1130.24,
+        2445.97
+      ],
+      "area": 2764530.39,
+      "iscrowd": 0,
+      "score": 0.54439,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 346,
+      "image_id": 114,
+      "category_id": 1,
+      "bbox": [
+        83.07,
+        31.62,
+        1124.39,
+        2442.78
+      ],
+      "area": 2746626.7,
+      "iscrowd": 0,
+      "score": 0.2794,
+      "label": "robot arm"
+    },
+    {
+      "id": 347,
+      "image_id": 114,
+      "category_id": 1,
+      "bbox": [
+        389.96,
+        1246.71,
+        628.04,
+        315.22
+      ],
+      "area": 197968.77,
+      "iscrowd": 0,
+      "score": 0.25435,
+      "label": "robot arm"
+    },
+    {
+      "id": 348,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        46.22,
+        222.8,
+        1177.81,
+        395.14
+      ],
+      "area": 465396.75,
+      "iscrowd": 0,
+      "score": 0.42435,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 349,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        46.83,
+        223.4,
+        1176.76,
+        394.83
+      ],
+      "area": 464625.3,
+      "iscrowd": 0,
+      "score": 0.40505,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 350,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        44.04,
+        258.49,
+        342.71,
+        223.54
+      ],
+      "area": 76610.38,
+      "iscrowd": 0,
+      "score": 0.37699,
+      "label": "robot arm"
+    },
+    {
+      "id": 351,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        201.11,
+        84.6,
+        873.69,
+        435.54
+      ],
+      "area": 380523.54,
+      "iscrowd": 0,
+      "score": 0.5185,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 352,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        202.39,
+        86.04,
+        871.9,
+        433.06
+      ],
+      "area": 377589.58,
+      "iscrowd": 0,
+      "score": 0.4227,
+      "label": "robot arm"
+    },
+    {
+      "id": 353,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        26.18,
+        39.21,
+        1225.68,
+        527.64
+      ],
+      "area": 646715.11,
+      "iscrowd": 0,
+      "score": 0.26667,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 354,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        4.63,
+        90.49,
+        976.39,
+        744.07
+      ],
+      "area": 726502.58,
+      "iscrowd": 0,
+      "score": 0.52867,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 355,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        397.39,
+        668.38,
+        583.11,
+        149.18
+      ],
+      "area": 86990.83,
+      "iscrowd": 0,
+      "score": 0.38693,
+      "label": "robot arm"
+    },
+    {
+      "id": 356,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        4.57,
+        91.09,
+        975.83,
+        743.33
+      ],
+      "area": 725356.85,
+      "iscrowd": 0,
+      "score": 0.25448,
+      "label": "arm"
+    },
+    {
+      "id": 357,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        66.79,
+        79.4,
+        1109.15,
+        634.4
+      ],
+      "area": 703652.39,
+      "iscrowd": 0,
+      "score": 0.4687,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 358,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        288.53,
+        226.25,
+        116.37,
+        84.83
+      ],
+      "area": 9871.18,
+      "iscrowd": 0,
+      "score": 0.31661,
+      "label": "robot arm"
+    },
+    {
+      "id": 359,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        288.32,
+        226.21,
+        116.69,
+        84.83
+      ],
+      "area": 9898.63,
+      "iscrowd": 0,
+      "score": 0.27599,
+      "label": "robot"
+    },
+    {
+      "id": 360,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        65.69,
+        80.69,
+        1109.54,
+        633.18
+      ],
+      "area": 702535.85,
+      "iscrowd": 0,
+      "score": 0.31614,
+      "label": "robot arm"
+    },
+    {
+      "id": 361,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        54.19,
+        17.21,
+        1060.42,
+        813.96
+      ],
+      "area": 863137.82,
+      "iscrowd": 0,
+      "score": 0.69126,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 362,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        53.08,
+        398.51,
+        501.48,
+        324.75
+      ],
+      "area": 162858.43,
+      "iscrowd": 0,
+      "score": 0.40091,
+      "label": "robot arm"
+    },
+    {
+      "id": 363,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        55.67,
+        17.84,
+        1056.78,
+        812.64
+      ],
+      "area": 858784.08,
+      "iscrowd": 0,
+      "score": 0.2533,
+      "label": "robot"
+    },
+    {
+      "id": 364,
+      "image_id": 120,
+      "category_id": 1,
+      "bbox": [
+        110.08,
+        232.94,
+        938.19,
+        468.53
+      ],
+      "area": 439574.07,
+      "iscrowd": 0,
+      "score": 0.53289,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 365,
+      "image_id": 120,
+      "category_id": 1,
+      "bbox": [
+        118.62,
+        393.5,
+        114.8,
+        76.84
+      ],
+      "area": 8821.48,
+      "iscrowd": 0,
+      "score": 0.34831,
+      "label": "robot arm"
+    },
+    {
+      "id": 366,
+      "image_id": 121,
+      "category_id": 1,
+      "bbox": [
+        143.9,
+        563.08,
+        898.95,
+        1138.48
+      ],
+      "area": 1023437.81,
+      "iscrowd": 0,
+      "score": 0.41753,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 367,
+      "image_id": 121,
+      "category_id": 1,
+      "bbox": [
+        144.75,
+        560.42,
+        897.81,
+        831.94
+      ],
+      "area": 746926.78,
+      "iscrowd": 0,
+      "score": 0.34803,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 368,
+      "image_id": 121,
+      "category_id": 1,
+      "bbox": [
+        4.64,
+        565.05,
+        477.91,
+        316.42
+      ],
+      "area": 151219.69,
+      "iscrowd": 0,
+      "score": 0.32119,
+      "label": "robot arm"
+    },
+    {
+      "id": 369,
+      "image_id": 122,
+      "category_id": 1,
+      "bbox": [
+        39.49,
+        109.17,
+        985.63,
+        704.43
+      ],
+      "area": 694301.59,
+      "iscrowd": 0,
+      "score": 0.39734,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 370,
+      "image_id": 122,
+      "category_id": 1,
+      "bbox": [
+        41.43,
+        109.69,
+        982.39,
+        703.51
+      ],
+      "area": 691117.44,
+      "iscrowd": 0,
+      "score": 0.50647,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 371,
+      "image_id": 122,
+      "category_id": 1,
+      "bbox": [
+        37.35,
+        388.36,
+        315.73,
+        408.25
+      ],
+      "area": 128895.8,
+      "iscrowd": 0,
+      "score": 0.2661,
+      "label": "robot arm"
+    },
+    {
+      "id": 372,
+      "image_id": 123,
+      "category_id": 1,
+      "bbox": [
+        259.62,
+        366.45,
+        844.7,
+        395.38
+      ],
+      "area": 333972.93,
+      "iscrowd": 0,
+      "score": 0.41834,
+      "label": "robot arm"
+    },
+    {
+      "id": 373,
+      "image_id": 123,
+      "category_id": 1,
+      "bbox": [
+        259.24,
+        365.92,
+        844.76,
+        397.03
+      ],
+      "area": 335397.69,
+      "iscrowd": 0,
+      "score": 0.5467,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 374,
+      "image_id": 123,
+      "category_id": 1,
+      "bbox": [
+        691.57,
+        396.14,
+        409.57,
+        354.77
+      ],
+      "area": 145302.29,
+      "iscrowd": 0,
+      "score": 0.28515,
+      "label": "robot arm"
+    },
+    {
+      "id": 375,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        70.15,
+        249.16,
+        245.42,
+        201.58
+      ],
+      "area": 49472.69,
+      "iscrowd": 0,
+      "score": 0.47932,
+      "label": "robot arm"
+    },
+    {
+      "id": 376,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        69.94,
+        155.65,
+        987.92,
+        396.58
+      ],
+      "area": 391791.26,
+      "iscrowd": 0,
+      "score": 0.36838,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 377,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        69.55,
+        156.19,
+        984.98,
+        395.58
+      ],
+      "area": 389639.24,
+      "iscrowd": 0,
+      "score": 0.38122,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 378,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        47.78,
+        501.76,
+        821.51,
+        1100.82
+      ],
+      "area": 904327.78,
+      "iscrowd": 0,
+      "score": 0.35174,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 379,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        42.92,
+        496.44,
+        1123.14,
+        1105.95
+      ],
+      "area": 1242134.28,
+      "iscrowd": 0,
+      "score": 0.41379,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 380,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        182.99,
+        303.75,
+        1061.4,
+        1596.88
+      ],
+      "area": 1694918.07,
+      "iscrowd": 0,
+      "score": 0.46129,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 381,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        13.31,
+        10.95,
+        1258.88,
+        1890.11
+      ],
+      "area": 2379414.66,
+      "iscrowd": 0,
+      "score": 0.30177,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 382,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        265.39,
+        1050.79,
+        921.84,
+        852.3
+      ],
+      "area": 785678.91,
+      "iscrowd": 0,
+      "score": 0.33872,
+      "label": "robot arm"
+    },
+    {
+      "id": 383,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        183.69,
+        305.74,
+        1073.12,
+        1595.05
+      ],
+      "area": 1711674.97,
+      "iscrowd": 0,
+      "score": 0.2776,
+      "label": "robot arm"
+    },
+    {
+      "id": 384,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        267.13,
+        840.99,
+        948.08,
+        1060.17
+      ],
+      "area": 1005121.86,
+      "iscrowd": 0,
+      "score": 0.3568,
+      "label": "robot arm"
+    },
+    {
+      "id": 385,
+      "image_id": 127,
+      "category_id": 1,
+      "bbox": [
+        34.77,
+        325.68,
+        1176.96,
+        164.83
+      ],
+      "area": 193997.32,
+      "iscrowd": 0,
+      "score": 0.6209,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 386,
+      "image_id": 127,
+      "category_id": 1,
+      "bbox": [
+        35.47,
+        325.97,
+        1175.43,
+        164.42
+      ],
+      "area": 193264.63,
+      "iscrowd": 0,
+      "score": 0.47136,
+      "label": "robot arm"
+    },
+    {
+      "id": 387,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        154.48,
+        443.41,
+        69.64,
+        74.34
+      ],
+      "area": 5176.61,
+      "iscrowd": 0,
+      "score": 0.38348,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 388,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        154.55,
+        443.56,
+        69.66,
+        74.25
+      ],
+      "area": 5172.0,
+      "iscrowd": 0,
+      "score": 0.37412,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 389,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        858.28,
+        404.68,
+        55.22,
+        90.51
+      ],
+      "area": 4998.32,
+      "iscrowd": 0,
+      "score": 0.47824,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 390,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        858.39,
+        404.62,
+        55.16,
+        90.46
+      ],
+      "area": 4990.22,
+      "iscrowd": 0,
+      "score": 0.3847,
+      "label": "robotic robot arm"
+    },
+    {
+      "id": 391,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        99.54,
+        49.77,
+        1098.83,
+        501.28
+      ],
+      "area": 550825.41,
+      "iscrowd": 0,
+      "score": 0.34283,
+      "label": "robot arm"
+    },
+    {
+      "id": 392,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        95.7,
+        49.14,
+        1165.24,
+        504.2
+      ],
+      "area": 587513.0,
+      "iscrowd": 0,
+      "score": 0.49439,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 393,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        550.65,
+        277.75,
+        615.09,
+        273.58
+      ],
+      "area": 168274.13,
+      "iscrowd": 0,
+      "score": 0.31136,
+      "label": "robot arm"
+    },
+    {
+      "id": 394,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        99.09,
+        49.88,
+        1073.68,
+        499.35
+      ],
+      "area": 536139.34,
+      "iscrowd": 0,
+      "score": 0.25031,
+      "label": "industrial"
+    },
+    {
+      "id": 395,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        17.4,
+        88.26,
+        1152.75,
+        618.54
+      ],
+      "area": 713026.79,
+      "iscrowd": 0,
+      "score": 0.57888,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 396,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        18.78,
+        88.88,
+        1150.33,
+        617.92
+      ],
+      "area": 710812.81,
+      "iscrowd": 0,
+      "score": 0.30194,
+      "label": "robot arm"
+    },
+    {
+      "id": 397,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        15.64,
+        321.18,
+        161.83,
+        213.63
+      ],
+      "area": 34570.45,
+      "iscrowd": 0,
+      "score": 0.34637,
+      "label": "robot arm"
+    },
+    {
+      "id": 398,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        255.07,
+        287.1,
+        1016.84,
+        491.38
+      ],
+      "area": 499655.62,
+      "iscrowd": 0,
+      "score": 0.41972,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 399,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        1119.19,
+        418.1,
+        154.57,
+        126.97
+      ],
+      "area": 19626.48,
+      "iscrowd": 0,
+      "score": 0.35712,
+      "label": "robot arm"
+    },
+    {
+      "id": 400,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        0.99,
+        0.63,
+        92.89,
+        197.43
+      ],
+      "area": 18339.35,
+      "iscrowd": 0,
+      "score": 0.2615,
+      "label": "arm"
+    },
+    {
+      "id": 401,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        90.24,
+        169.67,
+        1047.77,
+        569.0
+      ],
+      "area": 596175.54,
+      "iscrowd": 0,
+      "score": 0.50853,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 402,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        96.44,
+        383.01,
+        1032.46,
+        354.62
+      ],
+      "area": 366130.13,
+      "iscrowd": 0,
+      "score": 0.43452,
+      "label": "robot arm"
+    },
+    {
+      "id": 403,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        96.86,
+        379.45,
+        1031.88,
+        358.61
+      ],
+      "area": 370047.24,
+      "iscrowd": 0,
+      "score": 0.29337,
+      "label": "robot arm"
+    },
+    {
+      "id": 404,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        91.33,
+        171.11,
+        1043.95,
+        567.84
+      ],
+      "area": 592791.28,
+      "iscrowd": 0,
+      "score": 0.32352,
+      "label": "robot arm"
+    },
+    {
+      "id": 405,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        47.45,
+        80.25,
+        1222.58,
+        679.62
+      ],
+      "area": 830890.71,
+      "iscrowd": 0,
+      "score": 0.51685,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 406,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        48.65,
+        81.82,
+        1222.29,
+        678.91
+      ],
+      "area": 829820.43,
+      "iscrowd": 0,
+      "score": 0.38863,
+      "label": "robot arm"
+    },
+    {
+      "id": 407,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        798.18,
+        324.99,
+        475.8,
+        409.77
+      ],
+      "area": 194967.55,
+      "iscrowd": 0,
+      "score": 0.28613,
+      "label": "robot arm"
+    },
+    {
+      "id": 408,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        66.42,
+        380.87,
+        608.18,
+        379.9
+      ],
+      "area": 231048.15,
+      "iscrowd": 0,
+      "score": 0.25432,
+      "label": "robot arm"
+    },
+    {
+      "id": 409,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        609.88,
+        437.78,
+        465.58,
+        155.48
+      ],
+      "area": 72388.4,
+      "iscrowd": 0,
+      "score": 0.40265,
+      "label": "robot arm"
+    },
+    {
+      "id": 410,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        242.16,
+        127.42,
+        839.08,
+        493.36
+      ],
+      "area": 413965.96,
+      "iscrowd": 0,
+      "score": 0.37148,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 411,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        609.7,
+        271.37,
+        470.08,
+        321.93
+      ],
+      "area": 151333.62,
+      "iscrowd": 0,
+      "score": 0.30444,
+      "label": "robot arm"
+    },
+    {
+      "id": 412,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        9.89,
+        0.96,
+        73.62,
+        624.46
+      ],
+      "area": 45972.55,
+      "iscrowd": 0,
+      "score": 0.2773,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 413,
+      "image_id": 135,
+      "category_id": 1,
+      "bbox": [
+        4.03,
+        2.0,
+        902.45,
+        846.39
+      ],
+      "area": 763820.61,
+      "iscrowd": 0,
+      "score": 0.33354,
+      "label": "robot arm"
+    },
+    {
+      "id": 414,
+      "image_id": 135,
+      "category_id": 1,
+      "bbox": [
+        192.56,
+        322.36,
+        533.39,
+        527.29
+      ],
+      "area": 281252.59,
+      "iscrowd": 0,
+      "score": 0.4558,
+      "label": "robot arm"
+    },
+    {
+      "id": 415,
+      "image_id": 135,
+      "category_id": 1,
+      "bbox": [
+        3.71,
+        1.91,
+        903.08,
+        846.91
+      ],
+      "area": 764827.9,
+      "iscrowd": 0,
+      "score": 0.53817,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 416,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        270.85,
+        14.67,
+        697.58,
+        851.5
+      ],
+      "area": 593988.12,
+      "iscrowd": 0,
+      "score": 0.40456,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 417,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        272.09,
+        15.47,
+        694.59,
+        850.61
+      ],
+      "area": 590827.03,
+      "iscrowd": 0,
+      "score": 0.44628,
+      "label": "robot arm"
+    },
+    {
+      "id": 418,
+      "image_id": 137,
+      "category_id": 1,
+      "bbox": [
+        3.76,
+        2.0,
+        1036.84,
+        846.3
+      ],
+      "area": 877480.72,
+      "iscrowd": 0,
+      "score": 0.3719,
+      "label": "robot arm"
+    },
+    {
+      "id": 419,
+      "image_id": 137,
+      "category_id": 1,
+      "bbox": [
+        3.51,
+        1.73,
+        1038.52,
+        847.07
+      ],
+      "area": 879702.96,
+      "iscrowd": 0,
+      "score": 0.55104,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 420,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        6.69,
+        53.17,
+        1260.07,
+        1835.12
+      ],
+      "area": 2312376.05,
+      "iscrowd": 0,
+      "score": 0.35524,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 421,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        3.86,
+        55.01,
+        834.81,
+        1739.93
+      ],
+      "area": 1452508.78,
+      "iscrowd": 0,
+      "score": 0.38152,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 422,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        3.61,
+        761.94,
+        430.61,
+        1033.11
+      ],
+      "area": 444863.57,
+      "iscrowd": 0,
+      "score": 0.38104,
+      "label": "robot arm"
+    },
+    {
+      "id": 423,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        3.26,
+        57.52,
+        833.11,
+        1737.41
+      ],
+      "area": 1447453.32,
+      "iscrowd": 0,
+      "score": 0.40652,
+      "label": "robot arm"
+    },
+    {
+      "id": 424,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        296.79,
+        36.22,
+        959.27,
+        812.61
+      ],
+      "area": 779517.22,
+      "iscrowd": 0,
+      "score": 0.52222,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 425,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        300.26,
+        37.35,
+        955.39,
+        811.64
+      ],
+      "area": 775432.29,
+      "iscrowd": 0,
+      "score": 0.36501,
+      "label": "robot arm"
+    },
+    {
+      "id": 426,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        300.36,
+        654.95,
+        382.23,
+        195.33
+      ],
+      "area": 74660.7,
+      "iscrowd": 0,
+      "score": 0.32612,
+      "label": "robot arm"
+    },
+    {
+      "id": 427,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        301.55,
+        36.9,
+        480.7,
+        808.4
+      ],
+      "area": 388599.55,
+      "iscrowd": 0,
+      "score": 0.25417,
+      "label": "robot"
+    },
+    {
+      "id": 428,
+      "image_id": 140,
+      "category_id": 1,
+      "bbox": [
+        4.49,
+        17.78,
+        991.25,
+        831.75
+      ],
+      "area": 824466.51,
+      "iscrowd": 0,
+      "score": 0.38383,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 429,
+      "image_id": 140,
+      "category_id": 1,
+      "bbox": [
+        3.86,
+        18.63,
+        990.81,
+        830.22
+      ],
+      "area": 822592.78,
+      "iscrowd": 0,
+      "score": 0.41125,
+      "label": "industrial robotic robot arm"
+    },
+    {
+      "id": 430,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        122.29,
+        113.13,
+        1022.19,
+        544.83
+      ],
+      "area": 556920.76,
+      "iscrowd": 0,
+      "score": 0.51869,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 431,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        123.24,
+        114.73,
+        1019.8,
+        542.27
+      ],
+      "area": 553004.21,
+      "iscrowd": 0,
+      "score": 0.44461,
+      "label": "robot arm"
+    },
+    {
+      "id": 432,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        124.97,
+        227.04,
+        1016.98,
+        427.58
+      ],
+      "area": 434837.91,
+      "iscrowd": 0,
+      "score": 0.27764,
+      "label": "robot arm"
+    },
+    {
+      "id": 433,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        309.54,
+        490.41,
+        194.05,
+        176.67
+      ],
+      "area": 34283.59,
+      "iscrowd": 0,
+      "score": 0.43555,
+      "label": "robot arm"
+    },
+    {
+      "id": 434,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        225.91,
+        227.46,
+        368.68,
+        544.72
+      ],
+      "area": 200826.37,
+      "iscrowd": 0,
+      "score": 0.38085,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 435,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        193.26,
+        90.58,
+        429.82,
+        835.5
+      ],
+      "area": 359118.43,
+      "iscrowd": 0,
+      "score": 0.32469,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 436,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        222.64,
+        222.09,
+        374.51,
+        644.38
+      ],
+      "area": 241328.33,
+      "iscrowd": 0,
+      "score": 0.25831,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 437,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        642.23,
+        376.19,
+        499.48,
+        1058.15
+      ],
+      "area": 528524.24,
+      "iscrowd": 0,
+      "score": 0.47069,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 438,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        17.59,
+        357.27,
+        1126.3,
+        1086.26
+      ],
+      "area": 1223457.05,
+      "iscrowd": 0,
+      "score": 0.31079,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 439,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        12.33,
+        357.78,
+        699.64,
+        1076.35
+      ],
+      "area": 753062.35,
+      "iscrowd": 0,
+      "score": 0.32787,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 440,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        42.36,
+        357.04,
+        500.68,
+        1075.58
+      ],
+      "area": 538522.53,
+      "iscrowd": 0,
+      "score": 0.27269,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 441,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        643.56,
+        376.56,
+        498.46,
+        1057.47
+      ],
+      "area": 527102.58,
+      "iscrowd": 0,
+      "score": 0.27085,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 442,
+      "image_id": 144,
+      "category_id": 1,
+      "bbox": [
+        261.58,
+        163.86,
+        57.57,
+        180.57
+      ],
+      "area": 10395.05,
+      "iscrowd": 0,
+      "score": 0.31043,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 443,
+      "image_id": 144,
+      "category_id": 1,
+      "bbox": [
+        956.49,
+        335.16,
+        225.45,
+        137.69
+      ],
+      "area": 31041.43,
+      "iscrowd": 0,
+      "score": 0.31912,
+      "label": "robot arm"
+    },
+    {
+      "id": 444,
+      "image_id": 144,
+      "category_id": 1,
+      "bbox": [
+        32.38,
+        21.52,
+        1234.65,
+        808.95
+      ],
+      "area": 998772.9,
+      "iscrowd": 0,
+      "score": 0.29273,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 445,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        281.63,
+        242.56,
+        174.8,
+        182.73
+      ],
+      "area": 31941.23,
+      "iscrowd": 0,
+      "score": 0.39364,
+      "label": "robot arm"
+    },
+    {
+      "id": 446,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        264.77,
+        187.89,
+        791.06,
+        362.6
+      ],
+      "area": 286839.66,
+      "iscrowd": 0,
+      "score": 0.39117,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 447,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        283.93,
+        223.04,
+        568.39,
+        225.22
+      ],
+      "area": 128015.2,
+      "iscrowd": 0,
+      "score": 0.3159,
+      "label": "robot arm"
+    },
+    {
+      "id": 448,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        5.33,
+        5.14,
+        1242.48,
+        933.18
+      ],
+      "area": 1159459.85,
+      "iscrowd": 0,
+      "score": 0.27137,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 449,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        220.55,
+        225.45,
+        858.61,
+        536.85
+      ],
+      "area": 460944.91,
+      "iscrowd": 0,
+      "score": 0.40476,
+      "label": "robot arm"
+    },
+    {
+      "id": 450,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        6.18,
+        9.55,
+        1265.29,
+        826.28
+      ],
+      "area": 1045477.66,
+      "iscrowd": 0,
+      "score": 0.41665,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 451,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        219.31,
+        223.92,
+        859.86,
+        539.19
+      ],
+      "area": 463628.58,
+      "iscrowd": 0,
+      "score": 0.25723,
+      "label": "robotic"
+    },
+    {
+      "id": 452,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        126.99,
+        34.43,
+        1006.6,
+        884.75
+      ],
+      "area": 890593.31,
+      "iscrowd": 0,
+      "score": 0.35104,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 453,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        132.94,
+        41.04,
+        992.37,
+        869.79
+      ],
+      "area": 863158.65,
+      "iscrowd": 0,
+      "score": 0.38781,
+      "label": "robot arm"
+    },
+    {
+      "id": 454,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        32.01,
+        36.91,
+        1233.05,
+        913.02
+      ],
+      "area": 1125799.89,
+      "iscrowd": 0,
+      "score": 0.38793,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 455,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        156.85,
+        61.52,
+        924.74,
+        809.21
+      ],
+      "area": 748309.54,
+      "iscrowd": 0,
+      "score": 0.25346,
+      "label": "robot"
+    },
+    {
+      "id": 456,
+      "image_id": 148,
+      "category_id": 1,
+      "bbox": [
+        33.45,
+        36.15,
+        1208.58,
+        822.52
+      ],
+      "area": 994084.06,
+      "iscrowd": 0,
+      "score": 0.54762,
+      "label": "industrial robotic arm robot"
+    },
+    {
+      "id": 457,
+      "image_id": 148,
+      "category_id": 1,
+      "bbox": [
+        34.64,
+        37.59,
+        1205.9,
+        819.31
+      ],
+      "area": 988003.03,
+      "iscrowd": 0,
+      "score": 0.29448,
+      "label": "arm"
+    },
+    {
+      "id": 458,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        323.92,
+        217.39,
+        520.72,
+        527.53
+      ],
+      "area": 274692.37,
+      "iscrowd": 0,
+      "score": 0.34618,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 459,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        326.07,
+        219.37,
+        286.53,
+        458.34
+      ],
+      "area": 131330.67,
+      "iscrowd": 0,
+      "score": 0.2827,
+      "label": "robot arm"
+    },
+    {
+      "id": 460,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        7.58,
+        3.55,
+        1252.36,
+        951.88
+      ],
+      "area": 1192094.57,
+      "iscrowd": 0,
+      "score": 0.26334,
+      "label": "industrial robotic arm"
+    },
+    {
+      "id": 461,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        325.68,
+        492.83,
+        264.94,
+        181.17
+      ],
+      "area": 47999.97,
+      "iscrowd": 0,
+      "score": 0.30014,
+      "label": "robot arm"
+    },
+    {
+      "id": 462,
+      "image_id": 150,
+      "category_id": 1,
+      "bbox": [
+        489.45,
+        34.46,
+        786.37,
+        813.44
+      ],
+      "area": 639666.35,
+      "iscrowd": 0,
+      "score": 0.43434,
+      "label": "industrial robotic arm robot arm"
+    },
+    {
+      "id": 463,
+      "image_id": 150,
+      "category_id": 1,
+      "bbox": [
+        3.73,
+        2.36,
+        411.68,
+        845.23
+      ],
+      "area": 347965.22,
+      "iscrowd": 0,
+      "score": 0.3295,
+      "label": "industrial robotic arm"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "industrial robotic arm",
+      "supercategory": "industrial equipment"
+    }
+  ]
+}

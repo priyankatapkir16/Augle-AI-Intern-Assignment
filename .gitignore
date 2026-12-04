@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Training logs
+runs/
+
+# Downloaded image dataset
+data/images/
+
+# Large model checkpoints
+checkpoints/*.pt
+checkpoints/*.pth
+
+# API keys and environment variables
+.env
+.env.*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
